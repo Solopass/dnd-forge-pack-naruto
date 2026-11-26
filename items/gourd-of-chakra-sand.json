@@ -1,0 +1,11 @@
+{
+  "id": "custom-item-gourd-of-chakra-sand",
+  "name": "Gourd of Chakra-Infused Sand",
+  "category": "shield",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "acFlatBonus": 2,
+  "entries": [
+    "Grants +2 AC without occupying your hands and intercepts incoming attacks with autonomous sand shields."
+  ]
+}

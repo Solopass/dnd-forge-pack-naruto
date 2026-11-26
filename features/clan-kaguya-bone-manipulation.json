@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-clan-kaguya-bone-manipulation",
+  "name": "Kaguya Clan: Bone Manipulation",
+  "category": "feature",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "entries": [
+    "Extrudes calcified skeletal bones as weapons and subdermal armor (Dead Bone Pulse, Dance of the Camellia)."
+  ]
+}

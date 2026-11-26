@@ -1,0 +1,73 @@
+{
+  "id": "custom-char-kenji-aburame",
+  "name": "Kenji Aburame",
+  "ruleset": "2014",
+  "level": 5,
+  "species": "Human (Aburame Clan)",
+  "background": "Genin / Chunin",
+  "classes": [
+    {
+      "name": "Shinobi",
+      "subclass": "Ninjutsu Specialist",
+      "level": 5,
+      "hitDie": "d8"
+    }
+  ],
+  "abilities": {
+    "str": 10,
+    "dex": 16,
+    "con": 14,
+    "int": 18,
+    "wis": 14,
+    "cha": 8
+  },
+  "hp": {
+    "current": 38,
+    "max": 38,
+    "temp": 0
+  },
+  "ac": 16,
+  "speed": 40,
+  "proficiencyBonus": 3,
+  "savingThrows": [
+    "dex",
+    "int"
+  ],
+  "skills": [
+    "arcana",
+    "investigation",
+    "nature",
+    "perception",
+    "stealth"
+  ],
+  "resourcePools": [
+    {
+      "id": "chakra_points",
+      "name": "Chakra Points",
+      "current": 7,
+      "max": 7,
+      "resetOn": "long"
+    }
+  ],
+  "equipment": [
+    "custom-item-kunai",
+    "custom-item-shuriken",
+    "custom-item-smoke-bomb",
+    "custom-item-military-ration-pill"
+  ],
+  "features": [
+    "custom-feat-shinobi-martial-arts",
+    "custom-feat-shinobi-unarmored-defense",
+    "custom-feat-shinobi-unarmored-movement",
+    "custom-feat-shinobi-chakra-pathway",
+    "custom-feat-clan-aburame-insect-manipulation",
+    "custom-feat-academy-chakra-control",
+    "custom-feat-background-genin-chunin"
+  ],
+  "spells": [
+    "custom-spl-clone-technique",
+    "custom-spl-substitution-technique",
+    "custom-spl-poison-mist"
+  ],
+  "notes": "Aburame Clan reconnaissance and chakra-drain specialist."
+}

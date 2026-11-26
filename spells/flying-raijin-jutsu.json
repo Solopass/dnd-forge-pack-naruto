@@ -1,0 +1,20 @@
+{
+  "id": "custom-spl-flying-raijin-jutsu",
+  "name": "Flying Raijin Jutsu (Hiraishin no Jutsu)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 4,
+  "school": "Conjuration",
+  "castingTime": "1 bonus action",
+  "range": "500 feet",
+  "components": "S",
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [],
+  "entries": [
+    "Bonus-action space-time teleportation to any inscribed Flying Raijin seal within 500 feet."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-kusarigama",
+  "name": "Kusarigama (Chained Hand Scythe)",
+  "category": "weapon",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "weaponMastery": "Slow",
+  "activities": [
+    {
+      "id": "act-kusarigama-strike",
+      "name": "Sickle & Weighted Chain Strike",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "1d6+@mod",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Simple Melee Weapon. Finesse, Reach (10 ft)."
+  ]
+}

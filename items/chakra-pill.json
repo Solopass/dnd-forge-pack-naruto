@@ -1,0 +1,10 @@
+{
+  "id": "custom-item-chakra-pill",
+  "name": "Chakra Restoration Pill",
+  "category": "gear",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Restores 2d6 + 2 spent chakra points as a bonus action (up to 5 times per long rest)."
+  ]
+}

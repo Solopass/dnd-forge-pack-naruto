@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-species-jinchuriki",
+  "name": "Jinchuriki (Tailed Beast Host)",
+  "category": "species",
+  "source": "Naruto: Shinobi (5e Class)",
+  "ruleset": "2014",
+  "entries": [
+    "Human shinobi sealed with one of the nine Tailed Beasts, granting Red Chakra reserves, elemental resistance, and inner conflict at 0 HP."
+  ]
+}

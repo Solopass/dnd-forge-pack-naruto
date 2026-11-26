@@ -1,0 +1,46 @@
+{
+  "id": "custom-mob-saiken-six-tails",
+  "name": "Saiken, the Six-Tailed Acid Slug",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 17,
+    "hp": 350,
+    "dexModifier": 2,
+    "cr": "20",
+    "size": "gargantuan",
+    "speeds": "40 ft, Climb 40 ft, Swim 50 ft",
+    "saves": "CON +15, WIS +10",
+    "skills": "Perception +15",
+    "resistances": [
+      "bludgeoning",
+      "piercing",
+      "slashing"
+    ],
+    "immunities": [
+      "acid",
+      "poison",
+      "poisoned",
+      "prone"
+    ],
+    "vulnerabilities": [],
+    "senses": "Blindsight 60 ft, Darkvision 120 ft, Passive Perception 25",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-saiken-leech-gap-gas",
+      "name": "Corrosive Alkali Mist (Recharge 5-6)",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "con",
+      "saveDcFormula": "21",
+      "damageFormula": "12d8",
+      "damageType": "acid"
+    }
+  ],
+  "entries": [
+    "Six-Tailed Bijuu secreting corrosive alkali slime and gas."
+  ]
+}

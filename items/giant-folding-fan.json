@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-giant-folding-fan",
+  "name": "Sunagakure Giant Iron Folding Fan",
+  "category": "weapon",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "weaponMastery": "Push",
+  "activities": [
+    {
+      "id": "act-fan-wind-scythe",
+      "name": "Wind Scythe Jutsu (Kamaitachi)",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "3d8",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Two-Handed, Reach (10 ft). Giant three-star iron war fan."
+  ]
+}

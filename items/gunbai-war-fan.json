@@ -1,0 +1,11 @@
+{
+  "id": "custom-item-gunbai-war-fan",
+  "name": "Madara's Gunbai (Uchiha War Fan)",
+  "category": "shield",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "acFlatBonus": 2,
+  "entries": [
+    "Grants +2 AC and reflects absorbed elemental jutsu back as a 30-foot cone of force energy."
+  ]
+}

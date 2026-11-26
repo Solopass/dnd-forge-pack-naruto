@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-feat-chakra-intensity",
+  "name": "Chakra Intensity",
+  "category": "feat",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Reroll any 1s on damage dice for D-Rank or higher Ninjutsu or Genjutsu."
+  ]
+}

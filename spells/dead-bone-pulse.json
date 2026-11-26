@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-dead-bone-pulse",
+  "name": "Dead Bone Pulse",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 3,
+  "school": "Transmutation",
+  "castingTime": "1 bonus action",
+  "range": "Self",
+  "components": "S",
+  "duration": "10 minutes",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-bone-blade-strike",
+      "name": "Calcified Bone Blade Strike",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "2d8+@mod",
+      "damageType": "piercing"
+    }
+  ],
+  "entries": [
+    "Grants +2 AC and 2d8 piercing forearm bone blades."
+  ]
+}

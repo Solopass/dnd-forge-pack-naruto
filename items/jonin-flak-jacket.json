@@ -1,0 +1,14 @@
+{
+  "id": "custom-item-jonin-flak-jacket",
+  "name": "Hidden Leaf Flak Jacket",
+  "category": "armor",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "acFormula": {
+    "base": 14,
+    "dexCap": 2
+  },
+  "entries": [
+    "Medium Armor worn by Chunin and Jonin of Konohagakure."
+  ]
+}

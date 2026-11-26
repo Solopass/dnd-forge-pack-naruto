@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-samehada",
+  "name": "Samehada (Sharkskin Greatsword)",
+  "category": "weapon",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "weaponMastery": "Graze",
+  "activities": [
+    {
+      "id": "act-samehada-shred",
+      "name": "Chakra-Shredding Slash",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "str",
+      "attackBonusFormula": "@mod+@prof+2",
+      "damageFormula": "2d6+@mod+2",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Sentient greatsword of the Seven Ninja Swords of the Mist that drains 1d4 chakra on a hit."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-background-urchin",
+  "name": "Urchin (War Orphan)",
+  "category": "background",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "+1 Dex or Con. Proficiencies: Stealth, Survival, Disguise Kit. Find black-market supplies and shelter in any town."
+  ]
+}

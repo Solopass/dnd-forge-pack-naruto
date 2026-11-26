@@ -1,0 +1,43 @@
+{
+  "id": "custom-mob-third-raikage-a",
+  "name": "A, the Third Raikage (Unbreakable Spear & Shield)",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 21,
+    "hp": 240,
+    "dexModifier": 5,
+    "cr": "17",
+    "size": "medium",
+    "speeds": "60 ft",
+    "saves": "STR +12, DEX +11, CON +12",
+    "skills": "Athletics +12, Intimidation +9, Perception +9",
+    "resistances": [
+      "bludgeoning",
+      "piercing",
+      "slashing"
+    ],
+    "immunities": [
+      "lightning",
+      "paralyzed"
+    ],
+    "vulnerabilities": [],
+    "senses": "Darkvision 60 ft, Passive Perception 19",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-raikage-hell-stab",
+      "name": "Hell Stab: One-Finger Nukite",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "12",
+      "damageFormula": "4d10+6",
+      "damageType": "lightning"
+    }
+  ],
+  "entries": [
+    "Lightning Release Chakra Mode granting +3 AC and 60 ft speed."
+  ]
+}

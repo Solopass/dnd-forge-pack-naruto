@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-particle-style-atomic-dismantling",
+  "name": "Particle Style: Atomic Dismantling Jutsu",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 8,
+  "school": "Evocation",
+  "castingTime": "1 action",
+  "range": "120 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-atomic-dismantling",
+      "name": "Project Translucent Chakra Cube",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "12d8",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Kekkei Tota molecular disintegration cube dealing 12d8 force damage."
+  ]
+}

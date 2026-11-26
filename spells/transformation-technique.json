@@ -1,0 +1,20 @@
+{
+  "id": "custom-spl-transformation-technique",
+  "name": "Transformation Technique (Henge no Jutsu)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 0,
+  "school": "Transmutation",
+  "castingTime": "1 action",
+  "range": "Self",
+  "components": "S",
+  "duration": "10 minutes",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [],
+  "entries": [
+    "Allows the user to assume the appearance of another person or object."
+  ]
+}

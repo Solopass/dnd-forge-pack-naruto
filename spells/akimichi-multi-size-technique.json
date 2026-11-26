@@ -1,0 +1,20 @@
+{
+  "id": "custom-spl-akimichi-multi-size-technique",
+  "name": "Multi-Size Technique",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 2,
+  "school": "Transmutation",
+  "castingTime": "1 bonus action",
+  "range": "Self",
+  "components": "S",
+  "duration": "1 minute",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [],
+  "entries": [
+    "Expands your size to Large (or Huge at 4th level), granting +1d4 melee damage and +5 ft reach."
+  ]
+}

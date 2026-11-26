@@ -1,0 +1,20 @@
+{
+  "id": "custom-spl-eight-inner-gates",
+  "name": "Eight Inner Gates: Gate of Limit",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 5,
+  "school": "Transmutation",
+  "castingTime": "1 bonus action",
+  "range": "Self",
+  "components": "S",
+  "duration": "1 minute",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [],
+  "entries": [
+    "Doubles speed, grants +2 AC, extra attack, and +2d6 unarmed damage."
+  ]
+}

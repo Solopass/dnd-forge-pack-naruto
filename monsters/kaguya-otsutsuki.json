@@ -1,0 +1,48 @@
+{
+  "id": "custom-mob-kaguya-otsutsuki",
+  "name": "Kaguya Otsutsuki, Progenitor of Chakra",
+  "category": "monster",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 22,
+    "hp": 450,
+    "dexModifier": 5,
+    "cr": "25",
+    "size": "medium",
+    "speeds": "30 ft, Fly 60 ft (hover)",
+    "saves": "CON +16, INT +15, WIS +16, CHA +15",
+    "skills": "Arcana +15, Insight +16, Perception +24",
+    "resistances": [
+      "bludgeoning",
+      "piercing",
+      "slashing"
+    ],
+    "immunities": [
+      "fire",
+      "cold",
+      "lightning",
+      "psychic",
+      "charmed",
+      "frightened"
+    ],
+    "vulnerabilities": [],
+    "senses": "Truesight 180 ft (Byakugan & Rinne Sharingan), Passive Perception 34",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-kaguya-expansive-truth-orb",
+      "name": "Expansive Truth-Seeking Orb (1/Day)",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "con",
+      "saveDcFormula": "24",
+      "damageFormula": "18d8",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Progenitor of Chakra wielding Amenominaka dimension shifts, Yomotsu Hirasaka portals, and All-Killing Ash Bones."
+  ]
+}

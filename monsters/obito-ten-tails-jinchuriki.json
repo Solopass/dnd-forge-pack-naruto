@@ -1,0 +1,46 @@
+{
+  "id": "custom-mob-obito-ten-tails-jinchuriki",
+  "name": "Obito Uchiha, Ten-Tails Jinchuriki",
+  "category": "monster",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 20,
+    "hp": 295,
+    "dexModifier": 5,
+    "cr": "20",
+    "size": "medium",
+    "speeds": "50 ft, Fly 50 ft (hover)",
+    "saves": "DEX +11, CON +12, INT +11, WIS +10",
+    "skills": "Deception +11, Insight +10, Perception +16, Stealth +11",
+    "resistances": [
+      "fire",
+      "lightning",
+      "cold",
+      "acid",
+      "thunder"
+    ],
+    "immunities": [
+      "poison",
+      "poisoned",
+      "charmed"
+    ],
+    "vulnerabilities": [],
+    "senses": "Truesight 120 ft, Passive Perception 26",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-obito-nunoboko-sword",
+      "name": "Sword of Nunoboko Strike",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "12",
+      "damageFormula": "4d8+6",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Ten-Tails Jinchuriki wielding Truth-Seeking Orbs and Sword of Nunoboko."
+  ]
+}

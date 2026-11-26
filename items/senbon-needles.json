@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-senbon-needles",
+  "name": "Senbon Throwing Needles",
+  "category": "weapon",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "weaponMastery": "Vex",
+  "activities": [
+    {
+      "id": "act-senbon-throw",
+      "name": "Pinpoint Senbon Volley",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "1d4+@mod",
+      "damageType": "piercing"
+    }
+  ],
+  "entries": [
+    "Simple Ranged Weapon. Thrown (30/60), Finesse, Hidden."
+  ]
+}

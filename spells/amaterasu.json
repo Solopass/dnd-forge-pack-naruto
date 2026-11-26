@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-amaterasu",
+  "name": "Amaterasu",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 6,
+  "school": "Evocation",
+  "castingTime": "1 action",
+  "range": "60 feet",
+  "components": "S",
+  "duration": "1 minute",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-amaterasu",
+      "name": "Ignite Black Flames",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "6d8",
+      "damageType": "fire"
+    }
+  ],
+  "entries": [
+    "Ignites inextinguishable black flames for 6d8 fire damage."
+  ]
+}

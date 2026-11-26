@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-poison-mist",
+  "name": "Poison Mist (Dokugiri)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 3,
+  "school": "Conjuration",
+  "castingTime": "1 action",
+  "range": "Self (20-foot cone)",
+  "components": "V, S",
+  "duration": "1 minute",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-poison-mist",
+      "name": "Exhale Toxic Cloud",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "con",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "4d8",
+      "damageType": "poison"
+    }
+  ],
+  "entries": [
+    "Exhales a 20-foot toxic cloud dealing 4d8 poison damage."
+  ]
+}

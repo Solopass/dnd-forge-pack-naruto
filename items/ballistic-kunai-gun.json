@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-ballistic-kunai-gun",
+  "name": "Ballistic Kunai Launcher",
+  "category": "weapon",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "weaponMastery": "Push",
+  "activities": [
+    {
+      "id": "act-ballistic-kunai-fire",
+      "name": "High-Velocity Kunai Volley",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "2d6+@mod",
+      "damageType": "piercing"
+    }
+  ],
+  "entries": [
+    "Exotic Ranged Weapon (range 80/240), Two-Handed."
+  ]
+}

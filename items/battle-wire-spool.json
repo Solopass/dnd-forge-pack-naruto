@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-battle-wire-spool",
+  "name": "Shinobi Battle Wire",
+  "category": "weapon",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "weaponMastery": "Topple",
+  "activities": [
+    {
+      "id": "act-battle-wire-snare",
+      "name": "Razor Wire Lash / Trip",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "1d4+@mod",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Used with kunai/shuriken to rig Trip Traps and Explosive Wire Fields."
+  ]
+}

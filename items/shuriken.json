@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-shuriken",
+  "name": "Shuriken",
+  "category": "weapon",
+  "source": "Naruto: Shinobi (5e Class)",
+  "ruleset": "2014",
+  "weaponMastery": "Vex",
+  "activities": [
+    {
+      "id": "act-shuriken-throw",
+      "name": "Throw Shuriken",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "1d4+@mod",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Finesse, Light, Thrown (range 30/90)."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "custom-mob-katsuyu-slug-summon",
+  "name": "Katsuyu, Great Slug of Shikkotsu Forest",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 16,
+    "hp": 180,
+    "dexModifier": 1,
+    "cr": "12",
+    "size": "gargantuan",
+    "speeds": "30 ft, Climb 30 ft",
+    "saves": "CON +9, WIS +9",
+    "skills": "Medicine +13, Perception +9",
+    "resistances": [
+      "bludgeoning",
+      "acid"
+    ],
+    "immunities": [
+      "poison",
+      "poisoned",
+      "prone"
+    ],
+    "vulnerabilities": [],
+    "senses": "Blindsight 60 ft, Passive Perception 19",
+    "legendaryActionsMax": 0
+  },
+  "activities": [
+    {
+      "id": "act-katsuyu-tongue-acid",
+      "name": "Tongue Sticky Acid (Recharge 5-6)",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "17",
+      "damageFormula": "8d8",
+      "damageType": "acid"
+    }
+  ],
+  "entries": [
+    "Splits into smaller clones to attach to allies and transmit healing remotely."
+  ]
+}

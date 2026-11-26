@@ -1,0 +1,36 @@
+{
+  "id": "custom-mob-zabuza-momochi",
+  "name": "Zabuza Momochi, Demon of the Hidden Mist",
+  "category": "monster",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 16,
+    "hp": 112,
+    "dexModifier": 4,
+    "cr": "8",
+    "size": "medium",
+    "speeds": "40 ft, Swim 40 ft",
+    "saves": "STR +7, DEX +7, CON +6",
+    "skills": "Athletics +7, Intimidation +6, Perception +5, Stealth +10",
+    "resistances": [],
+    "immunities": [],
+    "vulnerabilities": [],
+    "senses": "Blindsight 30 ft, Darkvision 60 ft, Passive Perception 15",
+    "legendaryActionsMax": 0
+  },
+  "activities": [
+    {
+      "id": "act-zabuza-executioner-cleave",
+      "name": "Kubikiribocho Heavy Cleave",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "8",
+      "damageFormula": "2d12+5",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Silent Killing inside Hidden Mist deals +3d6 slashing damage."
+  ]
+}

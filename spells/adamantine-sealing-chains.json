@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-adamantine-sealing-chains",
+  "name": "Adamantine Sealing Chains",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 5,
+  "school": "Abjuration",
+  "castingTime": "1 action",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "1 minute",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-adamantine-chains",
+      "name": "Manifest Sealing Chains",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "str",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "4d8",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Restrains a target in golden chakra chains and suppresses spell/chakra use."
+  ]
+}

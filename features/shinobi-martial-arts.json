@@ -1,0 +1,24 @@
+{
+  "id": "custom-feat-shinobi-martial-arts",
+  "name": "Shinobi Martial Arts",
+  "category": "feature",
+  "source": "Naruto: Shinobi (5e Class)",
+  "ruleset": "2014",
+  "activities": [
+    {
+      "id": "act-shinobi-unarmed-strike",
+      "name": "Shinobi Unarmed Strike",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "1d4+@mod",
+      "damageType": "bludgeoning"
+    }
+  ],
+  "entries": [
+    "At 1st level, you have experience with styles of fighting that emphasize your speed and guile, and you have trained to use your body like a weapon.",
+    "You can use Dexterity instead of Strength for the attack and damage rolls of your unarmed strikes and any weapons that you are proficient with which don't have the heavy property.",
+    "You can roll a d4 in place of the normal damage of your unarmed strikes. This die changes as you gain shinobi levels."
+  ]
+}

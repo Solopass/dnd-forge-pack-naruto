@@ -1,0 +1,28 @@
+{
+  "id": "custom-spl-hundred-healings-mitotic-regeneration",
+  "name": "Ninja Art: Mitotic Regeneration — One Hundred Healings",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 7,
+  "school": "Necromancy",
+  "castingTime": "1 bonus action",
+  "range": "Self",
+  "components": "S",
+  "duration": "1 minute",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-activate-hundred-healings",
+      "name": "Release Byakugo Forehead Seal",
+      "type": "heal",
+      "actionEconomy": "bonus_action",
+      "healingFormula": "6d8+@spell"
+    }
+  ],
+  "entries": [
+    "Restores 6d8 + modifier HP immediately and regenerates 20 HP per turn for 1 minute."
+  ]
+}

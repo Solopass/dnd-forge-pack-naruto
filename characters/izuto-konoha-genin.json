@@ -1,0 +1,67 @@
+{
+  "id": "custom-char-izuto-konoha-genin",
+  "name": "Izuto (Squad Kenjiro Genin)",
+  "ruleset": "2014",
+  "level": 1,
+  "species": "Human (Konohagakure)",
+  "background": "Hard Worker (Taijutsu Devotee)",
+  "classes": [
+    {
+      "name": "Shinobi",
+      "subclass": "Taijutsu Specialist",
+      "level": 1,
+      "hitDie": "d8"
+    }
+  ],
+  "abilities": {
+    "str": 14,
+    "dex": 16,
+    "con": 14,
+    "int": 10,
+    "wis": 12,
+    "cha": 10
+  },
+  "hp": {
+    "current": 10,
+    "max": 10,
+    "temp": 0
+  },
+  "ac": 16,
+  "speed": 30,
+  "proficiencyBonus": 3,
+  "savingThrows": [
+    "dex",
+    "int"
+  ],
+  "skills": [
+    "acrobatics",
+    "athletics",
+    "perception",
+    "stealth"
+  ],
+  "resourcePools": [
+    {
+      "id": "chakra_points",
+      "name": "Chakra Points",
+      "current": 4,
+      "max": 4,
+      "resetOn": "long"
+    }
+  ],
+  "equipment": [
+    "custom-item-kunai",
+    "custom-item-iron-claw-gauntlets",
+    "custom-item-military-ration-pill"
+  ],
+  "features": [
+    "custom-feat-shinobi-martial-arts",
+    "custom-feat-shinobi-unarmored-defense",
+    "custom-feat-academy-chakra-control",
+    "custom-feat-background-hard-worker"
+  ],
+  "spells": [
+    "custom-spl-clone-technique",
+    "custom-spl-substitution-technique"
+  ],
+  "notes": "Newly graduated Konoha Genin assigned to Squad Kenjiro alongside Arata and Suiko (Intro - Start.md)."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "custom-mob-madara-uchiha",
+  "name": "Madara Uchiha, Ghost of the Uchiha",
+  "category": "monster",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 21,
+    "hp": 310,
+    "dexModifier": 5,
+    "cr": "21",
+    "size": "medium",
+    "speeds": "50 ft, Fly 50 ft",
+    "saves": "STR +12, DEX +12, CON +13, INT +13, WIS +11",
+    "skills": "Athletics +12, History +13, Intimidation +12, Perception +18",
+    "resistances": [
+      "fire",
+      "force",
+      "psychic"
+    ],
+    "immunities": [
+      "charmed",
+      "frightened"
+    ],
+    "vulnerabilities": [],
+    "senses": "Truesight 120 ft (Rinnegan), Passive Perception 28",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-madara-shattered-heaven",
+      "name": "Tengai Shinsei: Twin Meteors (1/Day)",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "21",
+      "damageFormula": "14d8",
+      "damageType": "bludgeoning"
+    }
+  ],
+  "entries": [
+    "Commands Rinnegan Preta Path absorption, Limbo Border Jail clones, and Tengai Shinsei meteors."
+  ]
+}

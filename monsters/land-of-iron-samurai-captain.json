@@ -1,0 +1,38 @@
+{
+  "id": "custom-mob-land-of-iron-samurai-captain",
+  "name": "Land of Iron Samurai Captain",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 18,
+    "hp": 95,
+    "dexModifier": 3,
+    "cr": "6",
+    "size": "medium",
+    "speeds": "30 ft",
+    "saves": "STR +7, CON +6, WIS +5",
+    "skills": "Athletics +7, Insight +5, Perception +5",
+    "resistances": [],
+    "immunities": [
+      "poisoned"
+    ],
+    "vulnerabilities": [],
+    "senses": "Passive Perception 15",
+    "legendaryActionsMax": 0
+  },
+  "activities": [
+    {
+      "id": "act-samurai-iaido-slash",
+      "name": "Chakra Sabre Iaijutsu Slash",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "7",
+      "damageFormula": "2d8+4",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Channels pure chakra along its katana blade, extending melee reach to 15 feet."
+  ]
+}

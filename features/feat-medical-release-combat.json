@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-feat-medical-release-combat",
+  "name": "Medical Release: Chakra Scalpel",
+  "category": "feat",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Unarmed strikes can deal slashing damage and reduce target speed by 15 ft on a critical hit or once per short rest."
+  ]
+}

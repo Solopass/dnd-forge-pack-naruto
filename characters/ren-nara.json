@@ -1,0 +1,75 @@
+{
+  "id": "custom-char-ren-nara",
+  "name": "Ren Nara",
+  "ruleset": "2014",
+  "level": 5,
+  "species": "Human (Nara Clan)",
+  "background": "Genin / Chunin",
+  "classes": [
+    {
+      "name": "Shinobi",
+      "subclass": "Genjutsu Specialist",
+      "level": 5,
+      "hitDie": "d8"
+    }
+  ],
+  "abilities": {
+    "str": 8,
+    "dex": 16,
+    "con": 14,
+    "int": 18,
+    "wis": 14,
+    "cha": 10
+  },
+  "hp": {
+    "current": 38,
+    "max": 38,
+    "temp": 0
+  },
+  "ac": 16,
+  "speed": 40,
+  "proficiencyBonus": 3,
+  "savingThrows": [
+    "dex",
+    "int"
+  ],
+  "skills": [
+    "acrobatics",
+    "history",
+    "investigation",
+    "perception",
+    "stealth"
+  ],
+  "resourcePools": [
+    {
+      "id": "chakra_points",
+      "name": "Chakra Points",
+      "current": 7,
+      "max": 7,
+      "resetOn": "long"
+    }
+  ],
+  "equipment": [
+    "custom-item-kunai",
+    "custom-item-shuriken",
+    "custom-item-explosive-tag",
+    "custom-item-smoke-bomb",
+    "custom-item-military-ration-pill"
+  ],
+  "features": [
+    "custom-feat-shinobi-martial-arts",
+    "custom-feat-shinobi-unarmored-defense",
+    "custom-feat-shinobi-unarmored-movement",
+    "custom-feat-shinobi-chakra-pathway",
+    "custom-feat-clan-nara-shadow-manipulation",
+    "custom-feat-academy-chakra-control",
+    "custom-feat-background-genin-chunin"
+  ],
+  "spells": [
+    "custom-spl-clone-technique",
+    "custom-spl-transformation-technique",
+    "custom-spl-genjutsu-release-kai",
+    "custom-spl-shadow-imitation-technique"
+  ],
+  "notes": "Nara Clan squad tactician specializing in battlefield control."
+}

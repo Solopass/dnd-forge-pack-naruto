@@ -1,0 +1,39 @@
+{
+  "id": "custom-mob-gamabunta-chief-toad",
+  "name": "Gamabunta, Chief Toad of Mount Myoboku",
+  "category": "monster",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 18,
+    "hp": 210,
+    "dexModifier": 2,
+    "cr": "13",
+    "size": "gargantuan",
+    "speeds": "50 ft, Swim 60 ft",
+    "saves": "STR +11, CON +10, WIS +7",
+    "skills": "Athletics +11, Perception +7",
+    "resistances": [
+      "bludgeoning",
+      "cold"
+    ],
+    "immunities": [],
+    "vulnerabilities": [],
+    "senses": "Darkvision 60 ft, Passive Perception 17",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-toad-dosu-blade",
+      "name": "Colossal Dosu Blade",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "11",
+      "damageFormula": "4d10+6",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Standing Leap up to 80 ft and Toad Oil Flame combos."
+  ]
+}

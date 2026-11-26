@@ -1,0 +1,40 @@
+{
+  "id": "custom-mob-manda-snake-summon",
+  "name": "Manda, Colossal Serpent of Ryuchi Cave",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 17,
+    "hp": 195,
+    "dexModifier": 4,
+    "cr": "13",
+    "size": "gargantuan",
+    "speeds": "50 ft, Swim 50 ft",
+    "saves": "STR +11, DEX +9, CON +10",
+    "skills": "Athletics +11, Intimidation +8, Perception +7",
+    "resistances": [
+      "poison"
+    ],
+    "immunities": [
+      "poisoned"
+    ],
+    "vulnerabilities": [],
+    "senses": "Blindsight 60 ft, Darkvision 60 ft, Passive Perception 17",
+    "legendaryActionsMax": 0
+  },
+  "activities": [
+    {
+      "id": "act-manda-crush-bite",
+      "name": "Colossal Fang Bite",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "11",
+      "damageFormula": "4d8+6",
+      "damageType": "piercing"
+    }
+  ],
+  "entries": [
+    "Skin Shedding Escape (1/Day) evades high-damage jutsu."
+  ]
+}

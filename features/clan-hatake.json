@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-clan-hatake",
+  "name": "Hatake Clan: White Fang Kenjutsu & Keen Instincts",
+  "category": "feature",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Proficiency and Dexterity scaling with tanto and chokuto, plus advantage on Perception and Survival checks relying on scent or hearing."
+  ]
+}

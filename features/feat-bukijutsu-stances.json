@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-feat-bukijutsu-stances",
+  "name": "Bukijutsu & Taijutsu Fighting Stances",
+  "category": "feat",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Strong Fist (+2 unarmed damage unarmored), Gentle Fist (drains 1 chakra on crit), and Iaijutsu Draw (+2 initiative and advantage on first draw slash)."
+  ]
+}

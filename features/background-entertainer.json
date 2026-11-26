@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-background-entertainer",
+  "name": "Entertainer (Covert Performer)",
+  "category": "background",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "+1 Cha or Dex. Proficiencies: Performance, Acrobatics, Disguise Kit. Free lodging via performances."
+  ]
+}

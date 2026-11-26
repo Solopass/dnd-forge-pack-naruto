@@ -1,0 +1,12 @@
+{
+  "format": "dnd-forge-pack@1",
+  "id": "naruto-5e",
+  "name": "Naruto 5e",
+  "version": "1.0.0",
+  "author": "Solopass",
+  "license": "personal-homebrew",
+  "ruleset": "2014",
+  "description": "Fan-made Naruto content for D&D 5e: spells, items, monsters, features and feats, and eight ready characters.",
+  "content": ["monsters/*.json", "spells/*.json", "items/*.json", "features/*.json"],
+  "characters": ["characters/*.json"]
+}

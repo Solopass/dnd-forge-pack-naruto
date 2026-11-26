@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-special-chakra-red-beast",
+  "name": "Special Chakra: Red Chakra (Path of the Beast)",
+  "category": "feature",
+  "source": "Naruto: Shinobi (5e Class)",
+  "ruleset": "2014",
+  "entries": [
+    "Volatile Tailed-Beast chakra; reaching half chakra max triggers berserk state with advantage on Str/Dex saves and +10 ft speed."
+  ]
+}

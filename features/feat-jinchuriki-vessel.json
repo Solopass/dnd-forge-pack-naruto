@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-feat-jinchuriki-vessel",
+  "name": "Jinchuriki Vessel",
+  "category": "feat",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "entries": [
+    "Increases chakra maximum by proficiency bonus and regenerates Con modifier HP/turn when below half HP (DC 13 Wis save at 0 HP to resist Tailed Beast Cloak berserk state)."
+  ]
+}

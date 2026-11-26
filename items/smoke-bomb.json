@@ -1,0 +1,10 @@
+{
+  "id": "custom-item-smoke-bomb",
+  "name": "Shinobi Smoke Bomb",
+  "category": "gear",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "entries": [
+    "Thrown up to 30 feet as a bonus action to create a 15-foot-radius cloud of heavy obscurement."
+  ]
+}

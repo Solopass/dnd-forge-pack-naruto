@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-triple-bladed-scythe",
+  "name": "Triple-Bladed Scythe (Sanjin no Ogama)",
+  "category": "weapon",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "weaponMastery": "Cleave",
+  "activities": [
+    {
+      "id": "act-triple-scythe-slash",
+      "name": "Tethered Triple-Blade Sweep",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "1d12+@mod",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Exotic Melee Weapon. Reach (10 ft), Two-Handed."
+  ]
+}

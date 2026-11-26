@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-background-academy-prodigy",
+  "name": "Academy Prodigy",
+  "category": "background",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "entries": [
+    "Proficiencies: Arcana (Ninshou), Investigation, Thieves' Tools. Automatically identify C-rank or lower jutsu being cast."
+  ]
+}

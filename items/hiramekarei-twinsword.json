@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-hiramekarei-twinsword",
+  "name": "Hiramekarei (Chakra-Shaping Twinsword)",
+  "category": "weapon",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "weaponMastery": "Cleave",
+  "activities": [
+    {
+      "id": "act-hiramekarei-release",
+      "name": "Chakra Hammer / Longsword Release",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "str",
+      "attackBonusFormula": "@mod+@prof+2",
+      "damageFormula": "2d6+@mod+2",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Double-handled broadsword that emits stored chakra as massive hammers or extended blades."
+  ]
+}

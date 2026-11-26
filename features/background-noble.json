@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-background-noble",
+  "name": "Noble (Clan Heir / Daimyo Court)",
+  "category": "background",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "+1 Int or Cha. Proficiencies: History, Persuasion, Security Kit. Position of Privilege with Daimyo courts."
+  ]
+}

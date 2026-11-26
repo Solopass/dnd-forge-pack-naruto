@@ -1,0 +1,14 @@
+{
+  "id": "custom-feat-nindo-ninja-ways",
+  "name": "Nindo: Personal Ninja Way (Part 1)",
+  "category": "feat",
+  "source": "Nindo - Ninja Ways (5e Supplement)",
+  "ruleset": "2014",
+  "entries": [
+    "\"I never go back on my word\": Declare next turn's action for advantage or target save disadvantage.",
+    "\"My purpose is to kill my target\": +2 attack and damage against 1 designated target.",
+    "\"Hot-blooded spirit\": Bonus action +10 ft speed and +2 unarmed attack/damage, -2 AC/saves.",
+    "\"I'll keep everyone alive\": Add half Shinobi level to healing spells.",
+    "\"I refuse to watch my ally die\": Reaction intercept reducing damage to an ally by 1d6 + proficiency bonus."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-shibuki-blast-sword",
+  "name": "Shibuki (Explosive Blast Sword)",
+  "category": "weapon",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "weaponMastery": "Push",
+  "activities": [
+    {
+      "id": "act-shibuki-slash",
+      "name": "Detonating Scroll Slash",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "str",
+      "attackBonusFormula": "@mod+@prof+1",
+      "damageFormula": "1d10+@mod+1",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Greatsword fitted with an internal scroll of explosive tags."
+  ]
+}

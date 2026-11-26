@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-kamui",
+  "name": "Kamui",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 6,
+  "school": "Conjuration",
+  "castingTime": "1 action",
+  "range": "90 feet",
+  "components": "S",
+  "duration": "1 minute",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-kamui",
+      "name": "Dimensional Spatial Tear",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "8d8",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Space-time vortex dealing 8d8 force damage or phasing the user into a pocket dimension."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "custom-char-arata-konoha-genin",
+  "name": "Arata (Squad Kenjiro Genin)",
+  "ruleset": "2014",
+  "level": 1,
+  "species": "Human (Konohagakure)",
+  "background": "Genin / Chunin",
+  "classes": [
+    {
+      "name": "Shinobi",
+      "subclass": "Ninjutsu Specialist",
+      "level": 1,
+      "hitDie": "d8"
+    }
+  ],
+  "abilities": {
+    "str": 10,
+    "dex": 16,
+    "con": 14,
+    "int": 16,
+    "wis": 12,
+    "cha": 10
+  },
+  "hp": {
+    "current": 10,
+    "max": 10,
+    "temp": 0
+  },
+  "ac": 16,
+  "speed": 30,
+  "proficiencyBonus": 3,
+  "savingThrows": [
+    "dex",
+    "int"
+  ],
+  "skills": [
+    "acrobatics",
+    "arcana",
+    "perception",
+    "stealth"
+  ],
+  "resourcePools": [
+    {
+      "id": "chakra_points",
+      "name": "Chakra Points",
+      "current": 4,
+      "max": 4,
+      "resetOn": "long"
+    }
+  ],
+  "equipment": [
+    "custom-item-kunai",
+    "custom-item-shuriken",
+    "custom-item-smoke-bomb"
+  ],
+  "features": [
+    "custom-feat-shinobi-martial-arts",
+    "custom-feat-shinobi-unarmored-defense",
+    "custom-feat-academy-chakra-control",
+    "custom-feat-background-genin-chunin"
+  ],
+  "spells": [
+    "custom-spl-clone-technique",
+    "custom-spl-transformation-technique",
+    "custom-spl-substitution-technique"
+  ],
+  "notes": "Newly graduated Konoha Genin assigned to Squad Kenjiro alongside Izuto and Suiko (Intro - Start.md)."
+}

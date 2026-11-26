@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-yuki-ice-release",
+  "name": "Ice Release: Demonic Mirroring Ice Crystals",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 4,
+  "school": "Evocation",
+  "castingTime": "1 action",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "1 minute",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-ice-release",
+      "name": "Shattering Ice Mirror Barrage",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "5d8",
+      "damageType": "cold"
+    }
+  ],
+  "entries": [
+    "Creates a 15-foot-radius dome of reflective ice mirrors for teleporting needle barrages."
+  ]
+}

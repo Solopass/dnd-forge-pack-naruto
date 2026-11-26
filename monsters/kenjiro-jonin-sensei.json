@@ -1,0 +1,36 @@
+{
+  "id": "custom-mob-kenjiro-jonin-sensei",
+  "name": "Kenjiro-sensei, Unconventional Konoha Jonin",
+  "category": "monster",
+  "source": "The Hidden Leaf Chronicles (Intro - Start)",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 17,
+    "hp": 110,
+    "dexModifier": 4,
+    "cr": "8",
+    "size": "medium",
+    "speeds": "40 ft",
+    "saves": "DEX +7, INT +7, WIS +6",
+    "skills": "Acrobatics +7, Insight +6, Perception +9, Stealth +7",
+    "resistances": [],
+    "immunities": [],
+    "vulnerabilities": [],
+    "senses": "Passive Perception 19",
+    "legendaryActionsMax": 0
+  },
+  "activities": [
+    {
+      "id": "act-kenjiro-kunai-strike",
+      "name": "Jonin Tactical Strike",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "7",
+      "damageFormula": "2d6+4",
+      "damageType": "piercing"
+    }
+  ],
+  "entries": [
+    "Jonin squad leader assigned to Arata, Izuto, and Suiko (Intro - Start.md)."
+  ]
+}

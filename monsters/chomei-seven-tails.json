@@ -1,0 +1,43 @@
+{
+  "id": "custom-mob-chomei-seven-tails",
+  "name": "Chomei, the Seven-Tailed Armored Beetle",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 21,
+    "hp": 310,
+    "dexModifier": 6,
+    "cr": "20",
+    "size": "gargantuan",
+    "speeds": "40 ft, Fly 80 ft",
+    "saves": "DEX +12, CON +13, WIS +10",
+    "skills": "Acrobatics +12, Perception +16",
+    "resistances": [
+      "bludgeoning",
+      "piercing",
+      "slashing"
+    ],
+    "immunities": [
+      "poison",
+      "poisoned"
+    ],
+    "vulnerabilities": [],
+    "senses": "Darkvision 120 ft, Passive Perception 26",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-chomei-horn-dive",
+      "name": "Supersonic Horn Dive",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "13",
+      "damageFormula": "4d8+7",
+      "damageType": "piercing"
+    }
+  ],
+  "entries": [
+    "Seven-Tailed Bijuu capable of supersonic flight and blinding scale powder."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-background-genius",
+  "name": "Genius (Child Prodigy)",
+  "category": "background",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "+1 Int or Dex. Proficiencies: Ninshou, Investigation. +1 AC/saves against a jutsu after observing it once."
+  ]
+}

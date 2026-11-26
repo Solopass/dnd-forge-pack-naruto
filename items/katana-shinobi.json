@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-katana-shinobi",
+  "name": "Shinobi Katana",
+  "category": "weapon",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "weaponMastery": "Vex",
+  "activities": [
+    {
+      "id": "act-katana-slash",
+      "name": "Katana Strike",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "1d8+@mod",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Martial Melee Weapon. Finesse, Deadly."
+  ]
+}

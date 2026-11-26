@@ -1,0 +1,39 @@
+{
+  "id": "custom-mob-mu-second-tsuchikage",
+  "name": "Mu, the Second Tsuchikage (Non-Person)",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 18,
+    "hp": 175,
+    "dexModifier": 4,
+    "cr": "16",
+    "size": "medium",
+    "speeds": "40 ft, Fly 50 ft (hover)",
+    "saves": "DEX +9, INT +11, WIS +10",
+    "skills": "Arcana +11, Perception +15, Stealth +14",
+    "resistances": [
+      "force"
+    ],
+    "immunities": [],
+    "vulnerabilities": [],
+    "senses": "Truesight 60 ft, Passive Perception 25",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-mu-atomic-dismantling",
+      "name": "Particle Style: Atomic Dismantling (Recharge 5-6)",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "19",
+      "damageFormula": "12d8",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Complete Chakra Erasure and Particle Style."
+  ]
+}

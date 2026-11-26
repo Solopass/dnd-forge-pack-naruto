@@ -1,0 +1,36 @@
+{
+  "id": "custom-mob-rogue-anbu-operative",
+  "name": "Rogue ANBU Black Ops Operative",
+  "category": "monster",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 17,
+    "hp": 91,
+    "dexModifier": 4,
+    "cr": "6",
+    "size": "medium",
+    "speeds": "40 ft, Climb 40 ft",
+    "saves": "DEX +7, INT +6",
+    "skills": "Acrobatics +7, Perception +6, Stealth +10",
+    "resistances": [],
+    "immunities": [],
+    "vulnerabilities": [],
+    "senses": "Darkvision 60 ft, Passive Perception 16",
+    "legendaryActionsMax": 0
+  },
+  "activities": [
+    {
+      "id": "act-anbu-tantoblade",
+      "name": "Chakra-Infused Tanto",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "7",
+      "damageFormula": "2d6+4",
+      "damageType": "piercing"
+    }
+  ],
+  "entries": [
+    "Makes three Chakra-Infused Tanto attacks and uses Body Flicker."
+  ]
+}

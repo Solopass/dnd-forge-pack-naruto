@@ -1,0 +1,20 @@
+{
+  "id": "custom-spl-earth-style-mud-wall",
+  "name": "Earth Style: Mud Wall (Doton: Doryuheki)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 2,
+  "school": "Conjuration",
+  "castingTime": "1 reaction",
+  "range": "30 feet",
+  "components": "V, S",
+  "duration": "10 minutes",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [],
+  "entries": [
+    "Reaction to raise a 30-foot-long, 15-foot-high chakra-hardened earthen rampart providing total cover."
+  ]
+}

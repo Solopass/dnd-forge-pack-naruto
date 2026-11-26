@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-clan-hebi",
+  "name": "Hebi Clan: Serpentine Physiology & Toxin Immunity",
+  "category": "feature",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Blindsight 20 ft against warm-blooded creatures, advantage on Acrobatics to escape grapples, and poison resistance."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "custom-item-breaching-tag",
+  "name": "Breaching Tag",
+  "category": "gear",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Demolition explosive dealing 3d6 fire + 3d6 bludgeoning damage (triple damage to constructs and structures)."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-kabutowari-blunt-sword",
+  "name": "Kabutowari (Helmsplitter Blunt Sword)",
+  "category": "weapon",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "weaponMastery": "Topple",
+  "activities": [
+    {
+      "id": "act-kabutowari-cleave",
+      "name": "Axe-and-Hammer Guard Break",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "str",
+      "attackBonusFormula": "@mod+@prof+1",
+      "damageFormula": "1d10+@mod+1",
+      "damageType": "bludgeoning"
+    }
+  ],
+  "entries": [
+    "Linked broad-axe and warhammer engineered to shatter shields and armor."
+  ]
+}

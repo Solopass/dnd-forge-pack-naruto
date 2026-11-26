@@ -1,0 +1,47 @@
+{
+  "id": "custom-mob-matatabi-two-tails",
+  "name": "Matatabi, the Two-Tailed Monster Cat",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 19,
+    "hp": 325,
+    "dexModifier": 6,
+    "cr": "20",
+    "size": "gargantuan",
+    "speeds": "70 ft, Climb 60 ft",
+    "saves": "DEX +12, CON +13, WIS +10",
+    "skills": "Acrobatics +12, Perception +16, Stealth +12",
+    "resistances": [
+      "bludgeoning",
+      "piercing",
+      "slashing"
+    ],
+    "immunities": [
+      "fire",
+      "charmed",
+      "frightened"
+    ],
+    "vulnerabilities": [
+      "cold"
+    ],
+    "senses": "Darkvision 120 ft, Passive Perception 26",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-matatabi-cat-fireball",
+      "name": "Mouse Hairball Blue Fire Barrage (Recharge 5-6)",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "21",
+      "damageFormula": "12d8",
+      "damageType": "fire"
+    }
+  ],
+  "entries": [
+    "Two-Tailed Bijuu shrouded in roaring blue spiritual flames."
+  ]
+}

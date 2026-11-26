@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-sansetsukon",
+  "name": "Sansetsukon (3-Section Staff)",
+  "category": "weapon",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "weaponMastery": "Topple",
+  "activities": [
+    {
+      "id": "act-sansetsukon-strike",
+      "name": "Three-Section Whip Strike",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "1d10+@mod",
+      "damageType": "bludgeoning"
+    }
+  ],
+  "entries": [
+    "Exotic Melee Weapon. Finesse, Two-Handed, Reach (10 ft)."
+  ]
+}

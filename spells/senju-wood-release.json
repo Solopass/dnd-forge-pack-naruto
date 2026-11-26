@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-senju-wood-release",
+  "name": "Wood Release: Deep Forest Emergence",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 4,
+  "school": "Conjuration",
+  "castingTime": "1 action",
+  "range": "90 feet",
+  "components": "V, S",
+  "duration": "1 minute",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-wood-release",
+      "name": "Erupt Living Timber",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "str",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "4d8",
+      "damageType": "bludgeoning"
+    }
+  ],
+  "entries": [
+    "Erupts a 20-foot-radius forest that restrains and crushes foes."
+  ]
+}

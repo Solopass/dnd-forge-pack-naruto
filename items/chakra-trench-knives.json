@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-chakra-trench-knives",
+  "name": "Chakra-Conductive Trench Knives (Hien)",
+  "category": "weapon",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "weaponMastery": "Nick",
+  "activities": [
+    {
+      "id": "act-trench-knife-slash",
+      "name": "Flying Swallow Chakra Blade Strike",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof+1",
+      "damageFormula": "1d6+@mod+1",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Finesse, Light. Twin brass-knuckle daggers forged from chakra-conducting metal."
+  ]
+}

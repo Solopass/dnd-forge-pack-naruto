@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-bashosen-elemental-fan",
+  "name": "Bashosen (Treasured Palm Fan)",
+  "category": "weapon",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "weaponMastery": "Push",
+  "activities": [
+    {
+      "id": "act-bashosen-elemental-wave",
+      "name": "Five-Nature Elemental Sweep",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "5d6",
+      "damageType": "fire"
+    }
+  ],
+  "entries": [
+    "Sage of Six Paths Treasured Tool capable of generating all five basic chakra natures."
+  ]
+}

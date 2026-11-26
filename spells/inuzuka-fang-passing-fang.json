@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-inuzuka-fang-passing-fang",
+  "name": "Fang Passing Fang",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 2,
+  "school": "Transmutation",
+  "castingTime": "1 action",
+  "range": "60 feet",
+  "components": "S",
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-fang-passing-fang",
+      "name": "Twin Spiral Charge",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "3d8+@mod",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Twin spiral charge dealing 3d8 slashing damage (+1d8 with hound companion)."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "custom-item-military-ration-pill",
+  "name": "Military Ration Pill (Hyorogan)",
+  "category": "gear",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "entries": [
+    "Bonus action consumable restoring 1d4+1 chakra points and removing 1 level of exhaustion."
+  ]
+}

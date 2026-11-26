@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-feat-seal-weaver",
+  "name": "Seal Weaver (Fuinjutsu Specialist)",
+  "category": "feat",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Halve downtime and Ryo costs to craft Jutsu Scrolls and Enhancement Seals; +1 to Fuinjutsu save DCs."
+  ]
+}

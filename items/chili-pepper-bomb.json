@@ -1,0 +1,10 @@
+{
+  "id": "custom-item-chili-pepper-bomb",
+  "name": "Chili Pepper Smoke Bomb",
+  "category": "gear",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Releases a pungent red capsaicin cloud granting advantage on saving throws against active Genjutsu."
+  ]
+}

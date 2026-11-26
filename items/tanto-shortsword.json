@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-tanto-shortsword",
+  "name": "ANBU Tanto (Short Blade)",
+  "category": "weapon",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "weaponMastery": "Nick",
+  "activities": [
+    {
+      "id": "act-tanto-stab",
+      "name": "Tanto Thrust",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "1d6+@mod",
+      "damageType": "piercing"
+    }
+  ],
+  "entries": [
+    "Simple Melee Weapon. Light, Finesse, Deadly."
+  ]
+}

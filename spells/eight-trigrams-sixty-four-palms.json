@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-eight-trigrams-sixty-four-palms",
+  "name": "Eight Trigrams Sixty-Four Palms",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 4,
+  "school": "Transmutation",
+  "castingTime": "1 action",
+  "range": "Touch",
+  "components": "S",
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-sixty-four-palms",
+      "name": "Gentle Fist Tenketsu Barrage",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "6d8+@mod",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Hyuga Gentle Fist flurry dealing 6d8 force damage and sealing the target's chakra points."
+  ]
+}

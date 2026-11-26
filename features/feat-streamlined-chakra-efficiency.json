@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-feat-streamlined-chakra-efficiency",
+  "name": "Streamlined Chakra Efficiency",
+  "category": "feat",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Reduce chakra cost of D-Rank and C-Rank jutsu by 1 (minimum 1) and gain +1 to Chakra Control concentration checks."
+  ]
+}

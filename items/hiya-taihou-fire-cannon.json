@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-hiya-taihou-fire-cannon",
+  "name": "Hiya Taihou (Chakra Fire Cannon)",
+  "category": "weapon",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "weaponMastery": "Push",
+  "activities": [
+    {
+      "id": "act-hiya-taihou-blast",
+      "name": "Fire Explosive Chakra Shell",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "8+@prof+@mod",
+      "damageFormula": "4d8",
+      "damageType": "fire"
+    }
+  ],
+  "entries": [
+    "Exotic Heavy Ranged Weapon (range 100/300), Two-Handed."
+  ]
+}

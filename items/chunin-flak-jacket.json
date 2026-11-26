@@ -1,0 +1,14 @@
+{
+  "id": "custom-item-chunin-flak-jacket",
+  "name": "Chunin Tactical Vest",
+  "category": "armor",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "acFormula": {
+    "base": 13,
+    "dexCap": 2
+  },
+  "entries": [
+    "Medium Armor fitted with 6 scroll pouches."
+  ]
+}

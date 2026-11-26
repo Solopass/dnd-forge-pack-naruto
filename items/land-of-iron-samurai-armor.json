@@ -1,0 +1,14 @@
+{
+  "id": "custom-item-land-of-iron-samurai-armor",
+  "name": "Land of Iron Samurai Armor",
+  "category": "armor",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "acFormula": {
+    "base": 17,
+    "dexCap": 0
+  },
+  "entries": [
+    "Heavy Armor with sealed kabuto mask granting advantage vs inhaled toxins."
+  ]
+}

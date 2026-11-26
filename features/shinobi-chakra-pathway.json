@@ -1,0 +1,12 @@
+{
+  "id": "custom-feat-shinobi-chakra-pathway",
+  "name": "Chakra Pathway System",
+  "category": "feature",
+  "source": "Naruto: Shinobi (5e Class)",
+  "ruleset": "2014",
+  "entries": [
+    "At 2nd level, your shinobi level determines your base number of chakra points, plus your Constitution modifier. Spent chakra is regained when you finish a long rest.",
+    "Spellcasting Ability: Intelligence is your spellcasting ability for your jutsu (Save DC = 8 + prof + Int; Attack = prof + Int).",
+    "Narrative Jutsu: Jutsu cast outside of initiative cost half as much Chakra as long as the jutsu will not damage or directly negatively affect a creature."
+  ]
+}

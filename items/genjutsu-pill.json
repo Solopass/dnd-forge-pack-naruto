@@ -1,0 +1,10 @@
+{
+  "id": "custom-item-genjutsu-pill",
+  "name": "Genjutsu Trance Pill",
+  "category": "gear",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Places consumer into a 1-hour hypnotic dream state (DC 15 Wisdom save to resist)."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-executioners-blade",
+  "name": "Kubikiribocho (Executioner's Blade)",
+  "category": "weapon",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "weaponMastery": "Cleave",
+  "activities": [
+    {
+      "id": "act-kubikiribocho-cleave",
+      "name": "Decapitating Cleave",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "str",
+      "attackBonusFormula": "@mod+@prof+1",
+      "damageFormula": "1d12+@mod+1",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Regenerates blade damage using iron from blood."
+  ]
+}

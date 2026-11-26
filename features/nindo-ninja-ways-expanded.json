@@ -1,0 +1,16 @@
+{
+  "id": "custom-feat-nindo-ninja-ways-expanded",
+  "name": "Nindo: Personal Ninja Way (Part 2)",
+  "category": "feat",
+  "source": "Nindo - Ninja Ways (5e Supplement)",
+  "ruleset": "2014",
+  "entries": [
+    "\"Rule of One's Own\": Impose disadvantage to earn Challenge Points for later advantage.",
+    "\"Crushing my enemies is all that matters\": Chain extra attacks when reducing targets to 0 HP.",
+    "\"A long life is paved with wisdom\": Narrative Jutsu cost quartered instead of halved.",
+    "\"Life over glory\": Disengage grants 1d4 + proficiency bonus temporary HP.",
+    "\"Even the strongest of enemies have a weakness\": Bonus action Perception check to reveal vulnerabilities/resistances/immunities.",
+    "\"I stay ready\": Act and take reactions even when surprised.",
+    "\"I will master all jutsu!\": Gain the basic technique of two Chakra Natures."
+  ]
+}

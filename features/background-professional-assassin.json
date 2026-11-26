@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-background-professional-assassin",
+  "name": "Professional Assassin",
+  "category": "background",
+  "source": "Naruto: Shinobi (5e Class)",
+  "ruleset": "2014",
+  "entries": [
+    "Proficiencies: Deception, Stealth, Poisoner's Kit, Thieves' Tools. Advantage on Stealth when shadowing targets."
+  ]
+}

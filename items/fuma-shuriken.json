@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-fuma-shuriken",
+  "name": "Fuma Shuriken (Demon Wind Shuriken)",
+  "category": "weapon",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "weaponMastery": "Vex",
+  "activities": [
+    {
+      "id": "act-fuma-shuriken-throw",
+      "name": "Hurl Collapsible Four-Blade Star",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "1d8+@mod",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Martial Ranged Weapon. Finesse, Thrown (range 40/120)."
+  ]
+}

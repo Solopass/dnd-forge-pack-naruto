@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-mind-body-switch-technique",
+  "name": "Mind Body Switch Technique",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 4,
+  "school": "Enchantment",
+  "castingTime": "1 action",
+  "range": "60 feet",
+  "components": "S",
+  "duration": "10 minutes",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-mind-body-switch",
+      "name": "Project Consciousness",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "wis",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "2d8",
+      "damageType": "psychic"
+    }
+  ],
+  "entries": [
+    "Projects your consciousness to possess a humanoid target on a failed Wisdom save."
+  ]
+}

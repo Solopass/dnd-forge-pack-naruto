@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-special-chakra-senjutsu",
+  "name": "Special Chakra: Senjutsu Nature Energy (Path of the Sage)",
+  "category": "feature",
+  "source": "Naruto: Shinobi (5e Class)",
+  "ruleset": "2014",
+  "entries": [
+    "Natural energy; holding more than 1/4 chakra max without Sage balancing petrifies the user into a stone Sage statue."
+  ]
+}

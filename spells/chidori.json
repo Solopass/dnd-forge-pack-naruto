@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-chidori",
+  "name": "Chidori (One Thousand Birds)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 3,
+  "school": "Evocation",
+  "castingTime": "1 action",
+  "range": "Self",
+  "components": "S",
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-chidori",
+      "name": "Lightning Thrust",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "int",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "5d10+@mod",
+      "damageType": "lightning"
+    }
+  ],
+  "entries": [
+    "Lightning Release lunge dealing 5d10 lightning damage and disabling reactions."
+  ]
+}

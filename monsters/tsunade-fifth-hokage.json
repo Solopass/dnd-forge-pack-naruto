@@ -1,0 +1,41 @@
+{
+  "id": "custom-mob-tsunade-fifth-hokage",
+  "name": "Tsunade, Fifth Hokage & Slug Princess",
+  "category": "monster",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 17,
+    "hp": 220,
+    "dexModifier": 3,
+    "cr": "16",
+    "size": "medium",
+    "speeds": "40 ft",
+    "saves": "STR +11, CON +11, WIS +9",
+    "skills": "Athletics +11, Insight +9, Intimidation +8, Medicine +14",
+    "resistances": [
+      "bludgeoning",
+      "poison"
+    ],
+    "immunities": [
+      "poisoned"
+    ],
+    "vulnerabilities": [],
+    "senses": "Passive Perception 14",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-tsunade-heavenly-foot",
+      "name": "Heavenly Foot of Pain",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "11",
+      "damageFormula": "4d10+6",
+      "damageType": "bludgeoning"
+    }
+  ],
+  "entries": [
+    "Commands Strength of a Hundred Seal regeneration and chakra-enhanced strength."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "custom-spl-edo-tensei-reanimation",
+  "name": "Summoning: Impure World Reincarnation (Edo Tensei)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 9,
+  "school": "Necromancy",
+  "castingTime": "1 minute",
+  "range": "10 feet",
+  "components": "V, S, M",
+  "duration": "24 hours",
+  "concentration": false,
+  "ritual": true,
+  "prepared": true,
+  "activities": [],
+  "entries": [
+    "Reanimates a deceased shinobi into an ash vessel that regenerates 20 HP per turn unless sealed."
+  ]
+}

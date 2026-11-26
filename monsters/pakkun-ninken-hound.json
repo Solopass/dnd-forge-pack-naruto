@@ -1,0 +1,36 @@
+{
+  "id": "custom-mob-pakkun-ninken-hound",
+  "name": "Pakkun, Ninja Tracking Hound (Ninken)",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 14,
+    "hp": 32,
+    "dexModifier": 3,
+    "cr": "1",
+    "size": "small",
+    "speeds": "40 ft",
+    "saves": "DEX +5, WIS +5",
+    "skills": "Perception +7, Stealth +5, Survival +7",
+    "resistances": [],
+    "immunities": [],
+    "vulnerabilities": [],
+    "senses": "Blindsight 30 ft, Passive Perception 17",
+    "legendaryActionsMax": 0
+  },
+  "activities": [
+    {
+      "id": "act-pakkun-bite",
+      "name": "Ninken Pinning Bite",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "5",
+      "damageFormula": "1d6+3",
+      "damageType": "piercing"
+    }
+  ],
+  "entries": [
+    "Advantage on Perception and Survival checks to track chakra signatures."
+  ]
+}

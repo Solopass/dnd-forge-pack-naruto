@@ -1,0 +1,10 @@
+{
+  "id": "custom-item-anbu-porcelain-mask",
+  "name": "ANBU Animal Porcelain Mask",
+  "category": "gear",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "entries": [
+    "Grants advantage on Deception checks to conceal identity and resistance to psychic damage."
+  ]
+}

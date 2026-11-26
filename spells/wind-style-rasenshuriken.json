@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-wind-style-rasenshuriken",
+  "name": "Wind Style: Rasenshuriken",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 6,
+  "school": "Evocation",
+  "castingTime": "1 action",
+  "range": "60 feet",
+  "components": "S",
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-rasenshuriken",
+      "name": "Hurl Wind Vortex Shuriken",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "10d6",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "S-Rank Wind Release dealing 10d6 slashing damage in a 20-foot radius and severing chakra pathways."
+  ]
+}

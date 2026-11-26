@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-clan-kuru",
+  "name": "Kuru Clan: Astral Illusion & Mind-Weaving",
+  "category": "feature",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Disadvantage on checks to discern your illusions and +1 to your Genjutsu save DC."
+  ]
+}

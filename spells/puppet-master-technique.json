@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-puppet-master-technique",
+  "name": "Puppet Master Technique (Kugutsu no Jutsu)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 2,
+  "school": "Transmutation",
+  "castingTime": "1 action",
+  "range": "60 feet",
+  "components": "S, M",
+  "duration": "1 hour",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-puppet-blade-barrage",
+      "name": "Chakra Thread Puppet Strike",
+      "type": "attack",
+      "actionEconomy": "bonus_action",
+      "attackAbility": "int",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "2d6+@mod",
+      "damageType": "piercing"
+    }
+  ],
+  "entries": [
+    "Controls combat puppets remotely via chakra threads up to 60 feet away."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "custom-mob-pain-deva-path",
+  "name": "Pain (Deva Path), Leader of Akatsuki",
+  "category": "monster",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 19,
+    "hp": 225,
+    "dexModifier": 4,
+    "cr": "17",
+    "size": "medium",
+    "speeds": "40 ft, Fly 40 ft (hover)",
+    "saves": "STR +9, CON +10, WIS +12, CHA +10",
+    "skills": "Insight +12, Intimidation +10, Perception +12",
+    "resistances": [
+      "force",
+      "psychic"
+    ],
+    "immunities": [
+      "charmed",
+      "frightened"
+    ],
+    "vulnerabilities": [],
+    "senses": "Truesight 120 ft, Passive Perception 22",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-pain-shinra-tensei",
+      "name": "Almighty Push (Shinra Tensei, Recharge 5-6)",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "str",
+      "saveDcFormula": "20",
+      "damageFormula": "8d8",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Controls repulsive and attractive gravitational forces via Rinnegan."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "custom-mob-kakashi-hatake-copy-ninja",
+  "name": "Kakashi Hatake, Copy Ninja of the Sharingan",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 18,
+    "hp": 155,
+    "dexModifier": 5,
+    "cr": "14",
+    "size": "medium",
+    "speeds": "40 ft",
+    "saves": "DEX +10, INT +10, WIS +8",
+    "skills": "Acrobatics +10, Investigation +10, Perception +13, Stealth +10",
+    "resistances": [
+      "lightning"
+    ],
+    "immunities": [],
+    "vulnerabilities": [],
+    "senses": "Truesight 60 ft, Passive Perception 23",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-kakashi-lightning-blade",
+      "name": "Lightning Blade (Raikiri)",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "11",
+      "damageFormula": "5d10+5",
+      "damageType": "lightning"
+    }
+  ],
+  "entries": [
+    "Wields Lightning Blade, Kamui, and Sharingan Copy Ninja reaction."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-tailed-beast-bomb",
+  "name": "Tailed Beast Bomb (Bijudama)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 8,
+  "school": "Evocation",
+  "castingTime": "1 action",
+  "range": "300 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-bijudama",
+      "name": "Detonate Condensed Chakra Sphere",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "12d8",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Jinchuriki ultimate blast dealing 12d8 force damage in a 40-foot radius."
+  ]
+}

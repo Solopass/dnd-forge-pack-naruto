@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-clan-tsuchigumo",
+  "name": "Tsuchigumo Clan: Forbidden Fury Fuinjutsu",
+  "category": "feature",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Once per long rest, release a chest seal to deal 4d8 force damage in a 30-foot radius and regain 3 spent chakra points."
+  ]
+}

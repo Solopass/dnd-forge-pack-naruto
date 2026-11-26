@@ -1,0 +1,41 @@
+{
+  "id": "custom-mob-kisame-hoshigaki",
+  "name": "Kisame Hoshigaki, Tailless Tailed Beast",
+  "category": "monster",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 17,
+    "hp": 190,
+    "dexModifier": 3,
+    "cr": "14",
+    "size": "medium",
+    "speeds": "40 ft, Swim 60 ft",
+    "saves": "STR +10, CON +10, WIS +7",
+    "skills": "Athletics +10, Intimidation +8, Perception +7",
+    "resistances": [
+      "cold",
+      "bludgeoning"
+    ],
+    "immunities": [],
+    "vulnerabilities": [
+      "lightning"
+    ],
+    "senses": "Blindsight 60 ft, Darkvision 60 ft, Passive Perception 17",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-kisame-samehada-shred",
+      "name": "Samehada Chakra-Shredding Slash",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "10",
+      "damageFormula": "3d8+5",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Drains 1d4 chakra points per hit and regenerates 15 HP/turn in water."
+  ]
+}

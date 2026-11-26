@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-night-guy",
+  "name": "Eighth Gate of Death: Night Guy (Yagai)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 9,
+  "school": "Evocation",
+  "castingTime": "1 action",
+  "range": "Self (60-foot line)",
+  "components": "S",
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-night-guy",
+      "name": "Crimson Dragon Space-Warping Kick",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof+5",
+      "damageFormula": "16d10+@mod",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Forbidden Taijutsu pinnacle dealing 16d10 + Dex force damage before dropping the user to 0 HP."
+  ]
+}

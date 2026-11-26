@@ -1,0 +1,11 @@
+{
+  "id": "custom-feat-academy-chakra-control",
+  "name": "Ninja Academy: Tree Climbing & Water Walking",
+  "category": "feature",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "entries": [
+    "Tree Climbing Practice (Kinobori no Waza): Walk and run up vertical surfaces and ceilings using chakra focused at your feet.",
+    "Water Surface Walking (Suimen Hokou no Waza): Stand, walk, and fight across liquid surfaces as solid ground."
+  ]
+}

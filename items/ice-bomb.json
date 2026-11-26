@@ -1,0 +1,22 @@
+{
+  "id": "custom-item-ice-bomb",
+  "name": "Cryo Ice Bomb",
+  "category": "gear",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "activities": [
+    {
+      "id": "act-throw-ice-bomb",
+      "name": "Detonate Flash-Freeze Sphere",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "con",
+      "saveDcFormula": "15",
+      "damageFormula": "4d6",
+      "damageType": "cold"
+    }
+  ],
+  "entries": [
+    "Deals 4d6 cold damage in a 10-foot radius and chills targets."
+  ]
+}

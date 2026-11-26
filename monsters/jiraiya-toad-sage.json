@@ -1,0 +1,38 @@
+{
+  "id": "custom-mob-jiraiya-toad-sage",
+  "name": "Jiraiya, Gallant Toad Sage",
+  "category": "monster",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 18,
+    "hp": 210,
+    "dexModifier": 4,
+    "cr": "16",
+    "size": "medium",
+    "speeds": "40 ft",
+    "saves": "STR +9, DEX +9, CON +10, WIS +10",
+    "skills": "Acrobatics +9, Investigation +8, Perception +10, Stealth +9",
+    "resistances": [
+      "fire"
+    ],
+    "immunities": [],
+    "vulnerabilities": [],
+    "senses": "Blindsight 60 ft, Passive Perception 20",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-jiraiya-massive-rasengan",
+      "name": "Ultra-Big Ball Rasengan",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "10",
+      "damageFormula": "6d10+5",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Commands Sage Mode, Needle Jizo, and Ultra-Big Ball Rasengan."
+  ]
+}

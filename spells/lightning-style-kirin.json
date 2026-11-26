@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-lightning-style-kirin",
+  "name": "Lightning Style: Kirin",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 7,
+  "school": "Evocation",
+  "castingTime": "1 action",
+  "range": "150 feet",
+  "components": "S",
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-kirin",
+      "name": "Call Down Thunderbeast",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "12d8",
+      "damageType": "lightning"
+    }
+  ],
+  "entries": [
+    "Calls down a natural thunderbeast for 12d8 lightning damage and paralysis."
+  ]
+}

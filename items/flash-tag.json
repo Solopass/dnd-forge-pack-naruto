@@ -1,0 +1,10 @@
+{
+  "id": "custom-item-flash-tag",
+  "name": "Flash Seal Tag",
+  "category": "gear",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Blinds and deafens creatures in a 15-foot radius on a failed DC 14 Constitution saving throw."
+  ]
+}

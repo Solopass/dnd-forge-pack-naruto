@@ -1,0 +1,40 @@
+{
+  "id": "custom-mob-enma-monkey-king",
+  "name": "Enma, Monkey King of Mount Kazen",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 18,
+    "hp": 175,
+    "dexModifier": 4,
+    "cr": "13",
+    "size": "large",
+    "speeds": "45 ft, Climb 45 ft",
+    "saves": "STR +10, DEX +9, CON +9",
+    "skills": "Acrobatics +9, Athletics +10, Perception +7",
+    "resistances": [
+      "bludgeoning",
+      "piercing",
+      "slashing"
+    ],
+    "immunities": [],
+    "vulnerabilities": [],
+    "senses": "Darkvision 60 ft, Passive Perception 17",
+    "legendaryActionsMax": 0
+  },
+  "activities": [
+    {
+      "id": "act-enma-adamantine-slam",
+      "name": "Adamantine-Hardened Palm Strike",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "10",
+      "damageFormula": "3d8+5",
+      "damageType": "bludgeoning"
+    }
+  ],
+  "entries": [
+    "Transforms into an indestructible telescoping adamantine bo staff."
+  ]
+}

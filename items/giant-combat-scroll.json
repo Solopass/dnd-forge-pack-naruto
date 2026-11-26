@@ -1,0 +1,10 @@
+{
+  "id": "custom-item-giant-combat-scroll",
+  "name": "Giant Sealing & Summoning Scroll",
+  "category": "gear",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Stores up to 20 weapons, 500 kunai/shuriken, or three pre-inscribed jutsu scrolls up to A-Rank."
+  ]
+}

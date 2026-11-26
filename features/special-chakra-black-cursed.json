@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-special-chakra-black-cursed",
+  "name": "Special Chakra: Black Chakra (Path of the Cursed)",
+  "category": "feature",
+  "source": "Naruto: Shinobi (5e Class)",
+  "ruleset": "2014",
+  "entries": [
+    "Corrupted Cursed Seal senjutsu chakra; reaching half chakra max triggers berserk state and +2 to one ability score (max 24)."
+  ]
+}

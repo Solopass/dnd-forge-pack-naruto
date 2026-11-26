@@ -1,0 +1,41 @@
+{
+  "id": "custom-mob-orochimaru",
+  "name": "Orochimaru of the Legendary Sannin",
+  "category": "monster",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 18,
+    "hp": 195,
+    "dexModifier": 5,
+    "cr": "16",
+    "size": "medium",
+    "speeds": "40 ft, Climb 40 ft",
+    "saves": "DEX +10, CON +10, INT +11",
+    "skills": "Arcana +11, Deception +11, Medicine +9, Stealth +10",
+    "resistances": [
+      "necrotic",
+      "poison"
+    ],
+    "immunities": [
+      "poisoned"
+    ],
+    "vulnerabilities": [],
+    "senses": "Blindsight 30 ft, Darkvision 120 ft, Passive Perception 14",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-orochimaru-kusanagi",
+      "name": "Sword of Kusanagi Strike",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "11",
+      "damageFormula": "2d8+6",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Wields Sword of Kusanagi, Triple Rashomon, and Oral Rebirth."
+  ]
+}

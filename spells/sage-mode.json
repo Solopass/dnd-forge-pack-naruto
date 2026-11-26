@@ -1,0 +1,20 @@
+{
+  "id": "custom-spl-sage-mode",
+  "name": "Sage Mode (Sennin Modo)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 5,
+  "school": "Transmutation",
+  "castingTime": "1 action",
+  "range": "Self",
+  "components": "S",
+  "duration": "1 minute",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [],
+  "entries": [
+    "Grants 60 ft blindsight, +2 spell save DC/attacks, and +2d6 force damage Frog Kata reach."
+  ]
+}

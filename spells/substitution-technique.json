@@ -1,0 +1,20 @@
+{
+  "id": "custom-spl-substitution-technique",
+  "name": "Substitution Technique (Kawarimi no Jutsu)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 1,
+  "school": "Conjuration",
+  "castingTime": "1 reaction",
+  "range": "15 feet",
+  "components": "S",
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [],
+  "entries": [
+    "Reaction when targeted by an attack: swap places with an inanimate object within 15 feet."
+  ]
+}

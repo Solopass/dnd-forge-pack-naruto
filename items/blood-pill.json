@@ -1,0 +1,19 @@
+{
+  "id": "custom-item-blood-pill",
+  "name": "Blood Replenishing Pill (Zoketsugan)",
+  "category": "gear",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "activities": [
+    {
+      "id": "act-consume-blood-pill",
+      "name": "Swallow Blood Pill",
+      "type": "heal",
+      "actionEconomy": "bonus_action",
+      "healingFormula": "2d6+5"
+    }
+  ],
+  "entries": [
+    "Restores 2d6 + 5 hit points as a bonus action and ends the bleeding condition."
+  ]
+}

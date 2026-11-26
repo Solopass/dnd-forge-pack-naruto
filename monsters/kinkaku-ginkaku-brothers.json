@@ -1,0 +1,43 @@
+{
+  "id": "custom-mob-kinkaku-ginkaku-brothers",
+  "name": "Kinkaku & Ginkaku, Gold and Silver Brothers",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 18,
+    "hp": 215,
+    "dexModifier": 4,
+    "cr": "15",
+    "size": "medium",
+    "speeds": "45 ft",
+    "saves": "STR +10, CON +11, CHA +8",
+    "skills": "Athletics +10, Intimidation +8, Perception +7",
+    "resistances": [
+      "fire",
+      "necrotic"
+    ],
+    "immunities": [
+      "charmed",
+      "frightened"
+    ],
+    "vulnerabilities": [],
+    "senses": "Darkvision 60 ft, Passive Perception 17",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-gold-silver-bashosen",
+      "name": "Bashosen Five-Element Wave",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "18",
+      "damageFormula": "6d6",
+      "damageType": "fire"
+    }
+  ],
+  "entries": [
+    "Wields Sage of Six Paths Treasured Tools and Nine-Tails Version 2 chakra cloak."
+  ]
+}

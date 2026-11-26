@@ -1,0 +1,43 @@
+{
+  "id": "custom-mob-kokuo-five-tails",
+  "name": "Kokuo, the Five-Tailed Dolphin-Horse",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 19,
+    "hp": 320,
+    "dexModifier": 5,
+    "cr": "20",
+    "size": "gargantuan",
+    "speeds": "80 ft, Swim 60 ft",
+    "saves": "STR +14, DEX +11, CON +13",
+    "skills": "Athletics +14, Perception +15",
+    "resistances": [
+      "bludgeoning",
+      "piercing",
+      "slashing",
+      "fire"
+    ],
+    "immunities": [
+      "cold"
+    ],
+    "vulnerabilities": [],
+    "senses": "Darkvision 120 ft, Passive Perception 25",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-kokuo-steam-horn-charge",
+      "name": "Boil-Powered Horn Charge",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "14",
+      "damageFormula": "4d10+8",
+      "damageType": "piercing"
+    }
+  ],
+  "entries": [
+    "Five-Tailed Bijuu wielding Boil Release superheated steam propulsion."
+  ]
+}

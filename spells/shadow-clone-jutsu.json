@@ -1,0 +1,20 @@
+{
+  "id": "custom-spl-shadow-clone-jutsu",
+  "name": "Shadow Clone Jutsu (Kage Bunshin no Jutsu)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 2,
+  "school": "Conjuration",
+  "castingTime": "1 action",
+  "range": "Self",
+  "components": "S",
+  "duration": "10 minutes",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [],
+  "entries": [
+    "Creates two physical 1-HP clones that can attack, Help, or scout and transfer memories upon dispersing."
+  ]
+}

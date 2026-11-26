@@ -1,0 +1,15 @@
+{
+  "id": "custom-feat-shinobi-unarmored-defense",
+  "name": "Shinobi Unarmored Defense",
+  "category": "feature",
+  "source": "Naruto: Shinobi (5e Class)",
+  "ruleset": "2014",
+  "acFormula": {
+    "base": 10,
+    "dexCap": null,
+    "bonusFormula": "@prof"
+  },
+  "entries": [
+    "At 1st level, while wearing no armor and not wielding a shield, your AC equals 10 + your Dexterity modifier + your proficiency bonus."
+  ]
+}

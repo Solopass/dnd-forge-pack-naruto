@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-special-chakra-purple-star",
+  "name": "Special Chakra: Purple Chakra (Path of the Star)",
+  "category": "feature",
+  "source": "Naruto: Shinobi (5e Class)",
+  "ruleset": "2014",
+  "entries": [
+    "Radioactive meteorite chakra; holding more than 1/4 chakra max inflicts 5 necrotic damage per turn until reduced."
+  ]
+}

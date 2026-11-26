@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-background-traveler",
+  "name": "Traveler (Borderlands Wanderer)",
+  "category": "background",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "+1 Wis or Dex. Proficiencies: Survival, Perception, Poison Kit. Know smuggling routes across the Five Great Nations."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-background-leader",
+  "name": "Leader (Squad Captain)",
+  "category": "background",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "+1 Cha or Int. Proficiencies: Persuasion, Insight, Forgery Kit. Bonus action bolster granting level + mod temp HP."
+  ]
+}

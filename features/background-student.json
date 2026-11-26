@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-background-student",
+  "name": "Student (Academy Scholar)",
+  "category": "background",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "+1 Int. Proficiencies: Ninshou, History, Forensics Kit. Restricted archive clearance in allied villages."
+  ]
+}

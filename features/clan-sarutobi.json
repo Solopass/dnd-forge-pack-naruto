@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-clan-sarutobi",
+  "name": "Sarutobi Clan: Will of Fire & Five-Nature Mastery",
+  "category": "feature",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Learn one additional basic Chakra Nature, gain +1 to Fire Release damage, and grant allies advantage against fear/charm as a reaction."
+  ]
+}

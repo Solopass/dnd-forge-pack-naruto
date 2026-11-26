@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-karasu-combat-puppet",
+  "name": "Karasu (Crow Combat Puppet)",
+  "category": "weapon",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "weaponMastery": "Vex",
+  "activities": [
+    {
+      "id": "act-karasu-poison-needles",
+      "name": "Senbon Needle Launcher",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "int",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "1d8+@mod",
+      "damageType": "piercing"
+    }
+  ],
+  "entries": [
+    "Articulated Sunagakure combat puppet fitted with poisoned blades and senbon launchers."
+  ]
+}

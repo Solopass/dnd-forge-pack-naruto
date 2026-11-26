@@ -1,0 +1,46 @@
+{
+  "id": "custom-mob-son-goku-four-tails",
+  "name": "Son Goku, the Four-Tailed Lava Ape",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 19,
+    "hp": 335,
+    "dexModifier": 4,
+    "cr": "21",
+    "size": "gargantuan",
+    "speeds": "50 ft, Climb 50 ft",
+    "saves": "STR +15, DEX +10, CON +14",
+    "skills": "Acrobatics +10, Athletics +15, Perception +15",
+    "resistances": [
+      "bludgeoning",
+      "piercing",
+      "slashing"
+    ],
+    "immunities": [
+      "fire",
+      "poison",
+      "poisoned"
+    ],
+    "vulnerabilities": [
+      "cold"
+    ],
+    "senses": "Darkvision 120 ft, Passive Perception 25",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-son-goku-monkey-flame-fist",
+      "name": "Monkey King Lava-Cloaked Slam",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "15",
+      "damageFormula": "4d8+9",
+      "damageType": "fire"
+    }
+  ],
+  "entries": [
+    "Four-Tailed Bijuu shrouded in Lava Release magma armor."
+  ]
+}

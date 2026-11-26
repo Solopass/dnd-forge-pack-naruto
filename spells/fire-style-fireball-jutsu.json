@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-fire-style-fireball-jutsu",
+  "name": "Fire Style: Fireball Jutsu",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 2,
+  "school": "Evocation",
+  "castingTime": "1 action",
+  "range": "60 feet",
+  "components": "V, S",
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-fireball-jutsu",
+      "name": "Exhale Grand Fireball",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "4d6",
+      "damageType": "fire"
+    }
+  ],
+  "entries": [
+    "Exhales a 15-foot-radius fireball dealing 4d6 fire damage."
+  ]
+}

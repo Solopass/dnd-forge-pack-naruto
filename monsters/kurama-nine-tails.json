@@ -1,0 +1,46 @@
+{
+  "id": "custom-mob-kurama-nine-tails",
+  "name": "Kurama, the Nine-Tailed Demon Fox",
+  "category": "monster",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 20,
+    "hp": 410,
+    "dexModifier": 5,
+    "cr": "24",
+    "size": "gargantuan",
+    "speeds": "60 ft",
+    "saves": "STR +16, DEX +12, CON +15, WIS +11",
+    "skills": "Athletics +16, Intimidation +13, Perception +18",
+    "resistances": [
+      "bludgeoning",
+      "piercing",
+      "slashing"
+    ],
+    "immunities": [
+      "fire",
+      "psychic",
+      "charmed",
+      "frightened"
+    ],
+    "vulnerabilities": [],
+    "senses": "Truesight 120 ft, Passive Perception 28",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-kurama-bijudama",
+      "name": "Cataclysmic Tailed Beast Bomb (Recharge 5-6)",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "23",
+      "damageFormula": "16d8",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Nine-Tailed Bijuu with Negative Emotion Sensing and Cataclysmic Tailed Beast Bomb."
+  ]
+}

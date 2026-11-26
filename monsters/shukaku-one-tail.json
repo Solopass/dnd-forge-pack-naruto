@@ -1,0 +1,46 @@
+{
+  "id": "custom-mob-shukaku-one-tail",
+  "name": "Shukaku, the One-Tailed Tanuki",
+  "category": "monster",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 19,
+    "hp": 315,
+    "dexModifier": 2,
+    "cr": "20",
+    "size": "gargantuan",
+    "speeds": "50 ft, Burrow 50 ft",
+    "saves": "STR +14, CON +14, WIS +9, CHA +10",
+    "skills": "Intimidation +10, Perception +15",
+    "resistances": [
+      "bludgeoning",
+      "piercing",
+      "slashing",
+      "lightning"
+    ],
+    "immunities": [
+      "poison",
+      "poisoned",
+      "petrified"
+    ],
+    "vulnerabilities": [],
+    "senses": "Tremorsense 120 ft, Darkvision 60 ft, Passive Perception 25",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-shukaku-wind-drilling-bullet",
+      "name": "Wind Style: Drilling Air Bullet (Recharge 5-6)",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "21",
+      "damageFormula": "12d8",
+      "damageType": "bludgeoning"
+    }
+  ],
+  "entries": [
+    "One-Tailed Bijuu commanding Magnet Release sand and wind bullets."
+  ]
+}

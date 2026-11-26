@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-background-hard-worker",
+  "name": "Hard Worker (Taijutsu Devotee)",
+  "category": "background",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "+1 Str or Con. Proficiencies: Athletics, Martial Arts, Weaponsmith Kit. Stay at 1 HP or auto-pass Str/Con save 1/long rest."
+  ]
+}

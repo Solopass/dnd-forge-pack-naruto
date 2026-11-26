@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-infinite-tsukuyomi",
+  "name": "Infinite Tsukuyomi",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 9,
+  "school": "Illusion",
+  "castingTime": "1 action",
+  "range": "Self (300-foot radius)",
+  "components": "S",
+  "duration": "24 hours",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-infinite-tsukuyomi",
+      "name": "Reflect Rinne Sharingan Moonbeams",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "wis",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "6d8",
+      "damageType": "psychic"
+    }
+  ],
+  "entries": [
+    "Rinne Sharingan lunar genjutsu trapping all creatures in a 300-foot radius in an eternal dream."
+  ]
+}

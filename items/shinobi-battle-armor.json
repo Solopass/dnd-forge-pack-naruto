@@ -1,0 +1,14 @@
+{
+  "id": "custom-item-shinobi-battle-armor",
+  "name": "Shinobi Warring-States Battle Armor",
+  "category": "armor",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "acFormula": {
+    "base": 16,
+    "dexCap": 0
+  },
+  "entries": [
+    "Heavy Armor engineered to allow full hand-seal mobility."
+  ]
+}

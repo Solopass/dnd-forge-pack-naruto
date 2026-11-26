@@ -1,0 +1,47 @@
+{
+  "id": "custom-mob-isobu-three-tails",
+  "name": "Isobu, the Three-Tailed Giant Turtle",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 22,
+    "hp": 340,
+    "dexModifier": 2,
+    "cr": "21",
+    "size": "gargantuan",
+    "speeds": "40 ft, Swim 70 ft",
+    "saves": "STR +14, CON +15, WIS +10",
+    "skills": "Athletics +14, Perception +16",
+    "resistances": [
+      "bludgeoning",
+      "piercing",
+      "slashing",
+      "fire"
+    ],
+    "immunities": [
+      "cold",
+      "poison",
+      "poisoned"
+    ],
+    "vulnerabilities": [
+      "lightning"
+    ],
+    "senses": "Blindsight 60 ft, Darkvision 120 ft, Passive Perception 26",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-isobu-shell-trample",
+      "name": "Spiked Shell Trample",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "14",
+      "damageFormula": "4d8+8",
+      "damageType": "bludgeoning"
+    }
+  ],
+  "entries": [
+    "Three-Tailed Bijuu wielding Coral Palm restraints and hallucinogenic mist."
+  ]
+}

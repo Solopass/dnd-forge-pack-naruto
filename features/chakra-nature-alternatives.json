@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-chakra-nature-alternatives",
+  "name": "Chakra Nature Alternatives",
+  "category": "feature",
+  "source": "Naruto: Shinobi (5e Class)",
+  "ruleset": "2014",
+  "entries": [
+    "Forgo learning a new chakra nature to increase maximum hit dice by 2, increase speed by 10 ft, increase chakra maximum by 5, or gain Affinity (+1 to DC, attack, and damage) in a known nature."
+  ]
+}

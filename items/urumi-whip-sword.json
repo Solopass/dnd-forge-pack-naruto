@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-urumi-whip-sword",
+  "name": "Urumi (Flexible Whip Sword)",
+  "category": "weapon",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "weaponMastery": "Graze",
+  "activities": [
+    {
+      "id": "act-urumi-lash",
+      "name": "Coiling Steel Ribbon Slash",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "1d8+@mod",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Exotic Melee Weapon. Finesse, Reach (15 ft)."
+  ]
+}

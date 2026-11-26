@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-background-genin-chunin",
+  "name": "Genin / Chunin",
+  "category": "background",
+  "source": "Naruto: Shinobi (5e Class)",
+  "ruleset": "2014",
+  "entries": [
+    "Proficiencies: Acrobatics, Perception, Herbalism Kit. Official village mission clearance and outpost support."
+  ]
+}

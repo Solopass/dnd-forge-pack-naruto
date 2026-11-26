@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-shadow-imitation-technique",
+  "name": "Shadow Imitation Technique",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 2,
+  "school": "Enchantment",
+  "castingTime": "1 action",
+  "range": "60 feet",
+  "components": "S",
+  "duration": "1 minute",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-shadow-imitation",
+      "name": "Bind Shadow",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "str",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "0",
+      "damageType": "necrotic"
+    }
+  ],
+  "entries": [
+    "Restrains a target on a failed Strength save and forces it to mirror your movements."
+  ]
+}

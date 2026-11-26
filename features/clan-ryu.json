@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-clan-ryu",
+  "name": "Ryu Clan: Dragon-Scale Aura & Fierce Chakra",
+  "category": "feature",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Once per short rest as a bonus action, coat unarmed/melee strikes in +1d6 fire or lightning aura for 1 minute."
+  ]
+}

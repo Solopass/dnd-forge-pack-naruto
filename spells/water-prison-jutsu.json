@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-water-prison-jutsu",
+  "name": "Water Prison Jutsu (Suiro no Jutsu)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 2,
+  "school": "Conjuration",
+  "castingTime": "1 action",
+  "range": "Touch",
+  "components": "S",
+  "duration": "1 minute",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-water-prison",
+      "name": "Trap in Heavy Water Sphere",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "str",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "1d8",
+      "damageType": "bludgeoning"
+    }
+  ],
+  "entries": [
+    "Traps a touched creature inside a heavy sphere of water, restraining and suffocating it."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "custom-item-shinobi-medical-poison-kit",
+  "name": "Shinobi Field Medicine & Poisoner's Kit",
+  "category": "gear",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Contains surgical scalpels, antidote syringes, and distillation vials for crafting D- through S-Rank poisons."
+  ]
+}

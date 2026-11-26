@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-feat-hand-seal-expert",
+  "name": "Hand Seal Expert",
+  "category": "feat",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Weave hand seals while holding a light weapon/tool in one hand and gain +2 to Ninshou/Illusion checks to disguise hand seals."
+  ]
+}

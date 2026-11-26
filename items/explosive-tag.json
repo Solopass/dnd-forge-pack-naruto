@@ -1,0 +1,22 @@
+{
+  "id": "custom-item-explosive-tag",
+  "name": "Explosive Tag (Paper Bomb)",
+  "category": "gear",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "activities": [
+    {
+      "id": "act-detonate-tag",
+      "name": "Detonate Explosive Tag",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "8+@prof+@mod",
+      "damageFormula": "3d6",
+      "damageType": "fire"
+    }
+  ],
+  "entries": [
+    "Detonates in a 10-foot-radius fiery blast."
+  ]
+}

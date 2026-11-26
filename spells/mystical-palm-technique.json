@@ -1,0 +1,28 @@
+{
+  "id": "custom-spl-mystical-palm-technique",
+  "name": "Mystical Palm Technique (Shosen Jutsu)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 1,
+  "school": "Evocation",
+  "castingTime": "1 action",
+  "range": "Touch",
+  "components": "S",
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-mystical-palm",
+      "name": "Channel Healing Chakra",
+      "type": "heal",
+      "actionEconomy": "action",
+      "healingFormula": "2d8+@spell"
+    }
+  ],
+  "entries": [
+    "Medical Ninjutsu restoring 2d8 + spellcasting modifier hit points."
+  ]
+}

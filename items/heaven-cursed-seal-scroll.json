@@ -1,0 +1,10 @@
+{
+  "id": "custom-item-heaven-cursed-seal-scroll",
+  "name": "Forbidden Cursed Seal Catalyst Scroll",
+  "category": "gear",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "entries": [
+    "Grants 3 Black Chakra points and +1d6 necrotic damage on attacks for 1 minute."
+  ]
+}

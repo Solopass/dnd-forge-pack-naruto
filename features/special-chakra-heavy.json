@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-special-chakra-heavy",
+  "name": "Special Chakra: Heavy Chakra",
+  "category": "feature",
+  "source": "Naruto: Shinobi (5e Class)",
+  "ruleset": "2014",
+  "entries": [
+    "Dense chakra requiring an 8:2 Heavy-to-Normal ratio or a Str/Con save to avoid jutsu failure."
+  ]
+}

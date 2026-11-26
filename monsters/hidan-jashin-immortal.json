@@ -1,0 +1,41 @@
+{
+  "id": "custom-mob-hidan-jashin-immortal",
+  "name": "Hidan, Immortal Zealot of Jashin",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 16,
+    "hp": 145,
+    "dexModifier": 4,
+    "cr": "11",
+    "size": "medium",
+    "speeds": "40 ft",
+    "saves": "STR +7, CON +9",
+    "skills": "Acrobatics +8, Intimidation +6, Religion +5",
+    "resistances": [
+      "necrotic"
+    ],
+    "immunities": [
+      "poison",
+      "poisoned"
+    ],
+    "vulnerabilities": [],
+    "senses": "Darkvision 60 ft, Passive Perception 11",
+    "legendaryActionsMax": 0
+  },
+  "activities": [
+    {
+      "id": "act-hidan-triple-scythe",
+      "name": "Triple-Bladed Scythe Sweep",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "8",
+      "damageFormula": "2d12+4",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Jashin Blood Ritual mirrors self-inflicted damage onto linked blood targets."
+  ]
+}

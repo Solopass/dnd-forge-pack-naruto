@@ -1,0 +1,10 @@
+{
+  "id": "custom-item-chakra-paper-strip",
+  "name": "Chakra Induction Paper",
+  "category": "gear",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "entries": [
+    "Reveals the user's primary elemental chakra nature (Fire, Wind, Lightning, Earth, or Water)."
+  ]
+}

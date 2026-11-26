@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-background-trouble-maker",
+  "name": "Trouble Maker (Village Prankster)",
+  "category": "background",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "+1 Dex or Cha. Proficiencies: Sleight of Hand, Stealth, Forgery Kit. Advantage shaking off urban pursuers."
+  ]
+}

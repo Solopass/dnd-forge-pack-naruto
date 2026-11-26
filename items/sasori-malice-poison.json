@@ -1,0 +1,10 @@
+{
+  "id": "custom-item-sasori-malice-poison",
+  "name": "Sasori's Malice (Heavy-Metal Puppet Toxin)",
+  "category": "gear",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Injury poison inflicting 4d6 poison damage and paralysis on a failed DC 17 Constitution save."
+  ]
+}

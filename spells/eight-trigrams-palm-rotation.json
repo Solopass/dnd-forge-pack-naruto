@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-eight-trigrams-palm-rotation",
+  "name": "Eight Trigrams Palms Revolving Heaven (Kaiten)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 2,
+  "school": "Abjuration",
+  "castingTime": "1 reaction",
+  "range": "Self (10-foot radius)",
+  "components": "S",
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-kaiten",
+      "name": "Chakra Dome Deflection",
+      "type": "save",
+      "actionEconomy": "reaction",
+      "saveAbility": "str",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "2d8",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Grants +5 AC as a reaction and blasts nearby foes for 2d8 force damage."
+  ]
+}

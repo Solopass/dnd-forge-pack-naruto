@@ -1,0 +1,10 @@
+{
+  "id": "custom-item-summoning-blood-contract-scroll",
+  "name": "Toad Mountain Blood Contract Scroll",
+  "category": "gear",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "entries": [
+    "Allows casting Summoning Jutsu (Kuchiyose no Jutsu) once per long rest to summon an allied ninja toad."
+  ]
+}

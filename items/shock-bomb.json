@@ -1,0 +1,22 @@
+{
+  "id": "custom-item-shock-bomb",
+  "name": "Lightning Shock Bomb",
+  "category": "gear",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "activities": [
+    {
+      "id": "act-throw-shock-bomb",
+      "name": "Detonate Lightning Sphere",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "dex",
+      "saveDcFormula": "15",
+      "damageFormula": "4d6",
+      "damageType": "lightning"
+    }
+  ],
+  "entries": [
+    "Deals 4d6 lightning damage in a 10-foot radius and shocks targets."
+  ]
+}

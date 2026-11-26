@@ -1,0 +1,42 @@
+{
+  "id": "custom-mob-gengetsu-hozuki-second-mizukage",
+  "name": "Gengetsu Hozuki, the Second Mizukage",
+  "category": "monster",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "monsterMeta": {
+    "ac": 18,
+    "hp": 180,
+    "dexModifier": 5,
+    "cr": "16",
+    "size": "medium",
+    "speeds": "40 ft, Swim 60 ft",
+    "saves": "DEX +10, INT +10, CHA +10",
+    "skills": "Deception +15, Perception +9, Stealth +10",
+    "resistances": [
+      "bludgeoning",
+      "piercing",
+      "slashing"
+    ],
+    "immunities": [],
+    "vulnerabilities": [
+      "lightning"
+    ],
+    "senses": "Darkvision 60 ft, Passive Perception 19",
+    "legendaryActionsMax": 3
+  },
+  "activities": [
+    {
+      "id": "act-gengetsu-water-pistol",
+      "name": "Water Gun Finger Shot",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackBonusFormula": "10",
+      "damageFormula": "3d8+5",
+      "damageType": "piercing"
+    }
+  ],
+  "entries": [
+    "Hydrification Technique & Giant Clam Mirage."
+  ]
+}

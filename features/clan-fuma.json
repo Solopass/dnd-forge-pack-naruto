@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-clan-fuma",
+  "name": "Fuma Clan: Giant Shuriken & Wire Arts",
+  "category": "feature",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "Proficiency with Fuma Shuriken and Battle Wire, doubled throwing ranges, and curved throws around cover."
+  ]
+}

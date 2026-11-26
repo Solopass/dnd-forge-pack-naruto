@@ -1,0 +1,11 @@
+{
+  "id": "custom-item-akatsuki-cloak",
+  "name": "Akatsuki Red-Cloud Cloak",
+  "category": "gear",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "acFlatBonus": 1,
+  "entries": [
+    "Grants +1 AC, advantage on Stealth checks in dim light/darkness, and conceals hand seals."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-background-hermit",
+  "name": "Hermit (Mountain Sage Disciple)",
+  "category": "background",
+  "source": "Naruto 5e Handbook",
+  "ruleset": "2014",
+  "entries": [
+    "+1 Wis or Con. Proficiencies: Medicine, Nature, Poison/Medicine Kit. Uncovered a secret scroll or Sage discovery."
+  ]
+}

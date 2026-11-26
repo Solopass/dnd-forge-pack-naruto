@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-tsukuyomi",
+  "name": "Tsukuyomi",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 7,
+  "school": "Illusion",
+  "castingTime": "1 action",
+  "range": "60 feet",
+  "components": "S",
+  "duration": "Instantaneous",
+  "concentration": false,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-tsukuyomi",
+      "name": "Trap in Illusory Realm",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "wis",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "10d6",
+      "damageType": "psychic"
+    }
+  ],
+  "entries": [
+    "Mangekyou Sharingan genjutsu dealing 10d6 psychic damage and stunning the target."
+  ]
+}

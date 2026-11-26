@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-kunai",
+  "name": "Kunai",
+  "category": "weapon",
+  "source": "Naruto: Shinobi (5e Class)",
+  "ruleset": "2014",
+  "weaponMastery": "Nick",
+  "activities": [
+    {
+      "id": "act-kunai-attack",
+      "name": "Kunai Strike / Throw",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof",
+      "damageFormula": "1d4+@mod",
+      "damageType": "piercing"
+    }
+  ],
+  "entries": [
+    "Finesse, Light, Thrown (range 20/60)."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "custom-item-sword-of-kusanagi",
+  "name": "Sword of Kusanagi (Orochimaru's Chokuto)",
+  "category": "weapon",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "weaponMastery": "Vex",
+  "activities": [
+    {
+      "id": "act-kusanagi-slash",
+      "name": "Telescoping Viper Blade Strike",
+      "type": "attack",
+      "actionEconomy": "action",
+      "attackAbility": "dex",
+      "attackBonusFormula": "@mod+@prof+3",
+      "damageFormula": "1d8+@mod+3",
+      "damageType": "slashing"
+    }
+  ],
+  "entries": [
+    "Finesse, Reach (15 ft). Indestructible telescoping chokuto controlled telekinetically."
+  ]
+}

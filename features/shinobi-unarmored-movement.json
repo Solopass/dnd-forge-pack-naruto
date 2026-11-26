@@ -1,0 +1,10 @@
+{
+  "id": "custom-feat-shinobi-unarmored-movement",
+  "name": "Shinobi Unarmored Movement",
+  "category": "feature",
+  "source": "Naruto: Shinobi (5e Class)",
+  "ruleset": "2014",
+  "entries": [
+    "At 2nd level, while wearing no armor and not wielding a shield, your speed increases by 10 feet. This bonus increases when you reach certain shinobi levels."
+  ]
+}

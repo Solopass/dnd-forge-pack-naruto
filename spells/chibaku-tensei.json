@@ -1,0 +1,31 @@
+{
+  "id": "custom-spl-chibaku-tensei",
+  "name": "Planetary Devastation (Chibaku Tensei)",
+  "category": "spell",
+  "source": "The Hidden Leaf Chronicles",
+  "ruleset": "2014",
+  "spellLevel": 9,
+  "school": "Transmutation",
+  "castingTime": "1 action",
+  "range": "150 feet",
+  "components": "V, S",
+  "duration": "1 minute",
+  "concentration": true,
+  "ritual": false,
+  "prepared": true,
+  "activities": [
+    {
+      "id": "act-cast-chibaku-tensei",
+      "name": "Release Black Gravity Core",
+      "type": "save",
+      "actionEconomy": "action",
+      "saveAbility": "str",
+      "saveDcFormula": "8+@prof+@spell",
+      "damageFormula": "10d8",
+      "damageType": "force"
+    }
+  ],
+  "entries": [
+    "Rinnegan gravitational core pulling creatures and terrain into a floating stone sphere."
+  ]
+}
