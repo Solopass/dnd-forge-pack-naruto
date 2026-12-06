@@ -19,5 +19,13 @@
   ],
   "entries": [
     "Simple Melee Weapon. Light, Finesse, Deadly."
-  ]
+  ],
+  "weapon": {
+    "kind": "simple",
+    "ranged": false,
+    "properties": [
+      "finesse",
+      "light"
+    ]
+  }
 }

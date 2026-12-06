@@ -19,5 +19,12 @@
   ],
   "entries": [
     "Needle longsword trailing steel wire to stitch pierced enemies together."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": [
+      "finesse"
+    ]
+  }
 }

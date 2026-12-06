@@ -19,5 +19,13 @@
   ],
   "entries": [
     "Finesse, Light. Twin brass-knuckle daggers forged from chakra-conducting metal."
-  ]
+  ],
+  "weapon": {
+    "kind": "simple",
+    "ranged": false,
+    "properties": [
+      "finesse",
+      "light"
+    ]
+  }
 }

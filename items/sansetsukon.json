@@ -19,5 +19,14 @@
   ],
   "entries": [
     "Exotic Melee Weapon. Finesse, Two-Handed, Reach (10 ft)."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": [
+      "finesse",
+      "two-handed",
+      "reach"
+    ]
+  }
 }

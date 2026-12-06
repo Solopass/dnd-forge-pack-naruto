@@ -19,5 +19,13 @@
   ],
   "entries": [
     "Paired lightning-forged blades hailed as the sharpest swords ever crafted."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": [
+      "finesse",
+      "light"
+    ]
+  }
 }

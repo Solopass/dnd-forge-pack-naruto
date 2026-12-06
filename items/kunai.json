@@ -19,5 +19,18 @@
   ],
   "entries": [
     "Finesse, Light, Thrown (range 20/60)."
-  ]
+  ],
+  "weapon": {
+    "kind": "simple",
+    "ranged": false,
+    "properties": [
+      "finesse",
+      "light",
+      "thrown"
+    ],
+    "range": {
+      "normal": 20,
+      "long": 60
+    }
+  }
 }

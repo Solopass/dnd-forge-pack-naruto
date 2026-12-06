@@ -19,5 +19,13 @@
   ],
   "entries": [
     "Exotic Melee Weapon. Reach (10 ft), Two-Handed."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": [
+      "reach",
+      "two-handed"
+    ]
+  }
 }

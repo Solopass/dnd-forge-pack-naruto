@@ -19,5 +19,13 @@
   ],
   "entries": [
     "Sentient greatsword of the Seven Ninja Swords of the Mist that drains 1d4 chakra on a hit."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": [
+      "heavy",
+      "two-handed"
+    ]
+  }
 }

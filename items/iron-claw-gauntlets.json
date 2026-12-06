@@ -19,5 +19,13 @@
   ],
   "entries": [
     "Martial Melee Weapon. Unarmed, Finesse, Light."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": [
+      "finesse",
+      "light"
+    ]
+  }
 }

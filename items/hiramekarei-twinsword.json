@@ -19,5 +19,12 @@
   ],
   "entries": [
     "Double-handled broadsword that emits stored chakra as massive hammers or extended blades."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": [
+      "two-handed"
+    ]
+  }
 }

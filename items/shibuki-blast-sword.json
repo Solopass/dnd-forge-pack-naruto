@@ -19,5 +19,13 @@
   ],
   "entries": [
     "Greatsword fitted with an internal scroll of explosive tags."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": [
+      "heavy",
+      "two-handed"
+    ]
+  }
 }

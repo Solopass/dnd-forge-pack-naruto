@@ -19,5 +19,13 @@
   ],
   "entries": [
     "Two-Handed, Reach (10 ft). Giant three-star iron war fan."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": [
+      "two-handed",
+      "reach"
+    ]
+  }
 }

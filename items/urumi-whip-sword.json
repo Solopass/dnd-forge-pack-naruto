@@ -19,5 +19,13 @@
   ],
   "entries": [
     "Exotic Melee Weapon. Finesse, Reach (15 ft)."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": [
+      "finesse",
+      "reach"
+    ]
+  }
 }

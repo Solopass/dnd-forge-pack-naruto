@@ -19,5 +19,12 @@
   ],
   "entries": [
     "Used with kunai/shuriken to rig Trip Traps and Explosive Wire Fields."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": [
+      "finesse"
+    ]
+  }
 }

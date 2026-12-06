@@ -19,5 +19,17 @@
   ],
   "entries": [
     "Simple Ranged Weapon. Thrown (30/60), Finesse, Hidden."
-  ]
+  ],
+  "weapon": {
+    "kind": "simple",
+    "ranged": true,
+    "properties": [
+      "finesse",
+      "thrown"
+    ],
+    "range": {
+      "normal": 30,
+      "long": 60
+    }
+  }
 }

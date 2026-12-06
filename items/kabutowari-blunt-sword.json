@@ -19,5 +19,10 @@
   ],
   "entries": [
     "Linked broad-axe and warhammer engineered to shatter shields and armor."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": []
+  }
 }

@@ -19,5 +19,17 @@
   ],
   "entries": [
     "Martial Ranged Weapon. Finesse, Thrown (range 40/120)."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": true,
+    "properties": [
+      "finesse",
+      "thrown"
+    ],
+    "range": {
+      "normal": 40,
+      "long": 120
+    }
+  }
 }

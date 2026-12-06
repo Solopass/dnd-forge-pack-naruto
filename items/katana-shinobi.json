@@ -19,5 +19,12 @@
   ],
   "entries": [
     "Martial Melee Weapon. Finesse, Deadly."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": [
+      "finesse"
+    ]
+  }
 }

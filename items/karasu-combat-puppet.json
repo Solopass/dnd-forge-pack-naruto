@@ -19,5 +19,12 @@
   ],
   "entries": [
     "Articulated Sunagakure combat puppet fitted with poisoned blades and senbon launchers."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": true,
+    "properties": [
+      "special"
+    ]
+  }
 }

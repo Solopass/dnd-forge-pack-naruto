@@ -19,5 +19,17 @@
   ],
   "entries": [
     "Exotic Heavy Ranged Weapon (range 100/300), Two-Handed."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": true,
+    "properties": [
+      "heavy",
+      "two-handed"
+    ],
+    "range": {
+      "normal": 100,
+      "long": 300
+    }
+  }
 }

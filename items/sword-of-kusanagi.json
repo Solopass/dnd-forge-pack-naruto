@@ -19,5 +19,13 @@
   ],
   "entries": [
     "Finesse, Reach (15 ft). Indestructible telescoping chokuto controlled telekinetically."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": [
+      "finesse",
+      "reach"
+    ]
+  }
 }

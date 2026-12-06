@@ -19,5 +19,13 @@
   ],
   "entries": [
     "Simple Melee Weapon. Finesse, Reach (10 ft)."
-  ]
+  ],
+  "weapon": {
+    "kind": "simple",
+    "ranged": false,
+    "properties": [
+      "finesse",
+      "reach"
+    ]
+  }
 }

@@ -23,6 +23,6 @@
     }
   ],
   "entries": [
-    "Restores 6d8 + modifier HP immediately and regenerates 20 HP per turn for 1 minute."
+    "You regain 6d8 + your spellcasting modifier hit points immediately, then regain 20 hit points each turn for 1 minute."
   ]
 }

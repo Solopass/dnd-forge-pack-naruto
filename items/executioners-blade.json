@@ -19,5 +19,10 @@
   ],
   "entries": [
     "Regenerates blade damage using iron from blood."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": []
+  }
 }

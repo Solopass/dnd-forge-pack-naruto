@@ -19,5 +19,10 @@
   ],
   "entries": [
     "Sage of Six Paths Treasured Tool capable of generating all five basic chakra natures."
-  ]
+  ],
+  "weapon": {
+    "kind": "martial",
+    "ranged": false,
+    "properties": []
+  }
 }
