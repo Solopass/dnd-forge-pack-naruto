@@ -20,7 +20,7 @@
 
 ## Cross-pack clashes
 
-Compared with 3471 entries (SRD built-ins and any other packs given): 0 exact name match(es), 0 near duplicate(s).
+Compared with 3466 entries (SRD built-ins and any other packs given): 0 exact name match(es), 0 near duplicate(s).
 
 ## Entries, worst first
 
