@@ -4,7 +4,7 @@
 
 - Entries: 189
 - Characters: 8
-- Average score: 93.1 / 100
+- Average score: 92.9 / 100
 - Entries with no issues: 0
 - By category: armor 4, background 13, feat 11, feature 30, gear 23, monster 33, shield 2, species 1, spell 45, weapon 27
 - Import check: 189 accepted, 0 auto-repaired, 0 rejected, 0 unreadable file(s)
@@ -17,10 +17,11 @@
 | item-no-weight | low | 56 |
 | spell-no-classes | medium | 45 |
 | spell-no-activity | medium | 12 |
+| feat-no-type | low | 11 |
 
 ## Cross-pack clashes
 
-Compared with 3471 entries (SRD built-ins and any other packs given): 0 exact name match(es), 0 near duplicate(s).
+Compared with 3464 entries (SRD built-ins and any other packs given): 0 exact name match(es), 0 near duplicate(s).
 
 ## Entries, worst first
 
@@ -75,6 +76,17 @@ Compared with 3471 entries (SRD built-ins and any other packs given): 0 exact na
 | 94 | armor | Hidden Leaf Flak Jacket | items/jonin-flak-jacket.json | item-no-weight, no-image |
 | 94 | armor | Land of Iron Samurai Armor | items/land-of-iron-samurai-armor.json | item-no-weight, no-image |
 | 94 | armor | Shinobi Warring-States Battle Armor | items/shinobi-battle-armor.json | item-no-weight, no-image |
+| 94 | feat | 8-Inner Gates: Eighth Gate of Death (Shimon) | features/feat-eight-inner-gates-shimon.json | feat-no-type, no-image |
+| 94 | feat | 8-Inner Gates: Gate of Limit & Gate of Wonder (Seimon / Keimon) | features/feat-eight-inner-gates-seimon.json | feat-no-type, no-image |
+| 94 | feat | Bukijutsu & Taijutsu Fighting Stances | features/feat-bukijutsu-stances.json | feat-no-type, no-image |
+| 94 | feat | Chakra Intensity | features/feat-chakra-intensity.json | feat-no-type, no-image |
+| 94 | feat | Hand Seal Expert | features/feat-hand-seal-expert.json | feat-no-type, no-image |
+| 94 | feat | Jinchuriki Vessel | features/feat-jinchuriki-vessel.json | feat-no-type, no-image |
+| 94 | feat | Medical Release: Chakra Scalpel | features/feat-medical-release-combat.json | feat-no-type, no-image |
+| 94 | feat | Nindo: Personal Ninja Way (Part 1) | features/nindo-ninja-ways.json | feat-no-type, no-image |
+| 94 | feat | Nindo: Personal Ninja Way (Part 2) | features/nindo-ninja-ways-expanded.json | feat-no-type, no-image |
+| 94 | feat | Seal Weaver (Fuinjutsu Specialist) | features/feat-seal-weaver.json | feat-no-type, no-image |
+| 94 | feat | Streamlined Chakra Efficiency | features/feat-streamlined-chakra-efficiency.json | feat-no-type, no-image |
 | 94 | gear | Akatsuki Red-Cloud Cloak | items/akatsuki-cloak.json | item-no-weight, no-image |
 | 94 | gear | ANBU Animal Porcelain Mask | items/anbu-porcelain-mask.json | item-no-weight, no-image |
 | 94 | gear | Benihisago (Crimson Gourd) & Kokinjo Rope | items/benihisago-crimson-gourd.json | item-no-weight, no-image |
@@ -140,17 +152,6 @@ Compared with 3471 entries (SRD built-ins and any other packs given): 0 exact na
 | 97 | background | Traveler (Borderlands Wanderer) | features/background-traveler.json | no-image |
 | 97 | background | Trouble Maker (Village Prankster) | features/background-trouble-maker.json | no-image |
 | 97 | background | Urchin (War Orphan) | features/background-urchin.json | no-image |
-| 97 | feat | 8-Inner Gates: Eighth Gate of Death (Shimon) | features/feat-eight-inner-gates-shimon.json | no-image |
-| 97 | feat | 8-Inner Gates: Gate of Limit & Gate of Wonder (Seimon / Keimon) | features/feat-eight-inner-gates-seimon.json | no-image |
-| 97 | feat | Bukijutsu & Taijutsu Fighting Stances | features/feat-bukijutsu-stances.json | no-image |
-| 97 | feat | Chakra Intensity | features/feat-chakra-intensity.json | no-image |
-| 97 | feat | Hand Seal Expert | features/feat-hand-seal-expert.json | no-image |
-| 97 | feat | Jinchuriki Vessel | features/feat-jinchuriki-vessel.json | no-image |
-| 97 | feat | Medical Release: Chakra Scalpel | features/feat-medical-release-combat.json | no-image |
-| 97 | feat | Nindo: Personal Ninja Way (Part 1) | features/nindo-ninja-ways.json | no-image |
-| 97 | feat | Nindo: Personal Ninja Way (Part 2) | features/nindo-ninja-ways-expanded.json | no-image |
-| 97 | feat | Seal Weaver (Fuinjutsu Specialist) | features/feat-seal-weaver.json | no-image |
-| 97 | feat | Streamlined Chakra Efficiency | features/feat-streamlined-chakra-efficiency.json | no-image |
 | 97 | feature | Aburame Clan: Insect Manipulation | features/clan-aburame-insect-manipulation.json | no-image |
 | 97 | feature | Akimichi Clan: Calorie Control | features/clan-akimichi-calorie-control.json | no-image |
 | 97 | feature | Byakugan | features/byakugan.json | no-image |
